@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 *.bak-*
 ga4_raw/*/hyros_d30_extra.json
+ga4_raw/*/hyros_d30_extra_unfiltered.json
+ga4_raw/*/*_unfiltered.json

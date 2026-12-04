@@ -52,6 +52,7 @@ def build(wdir):
     T, P = 'this', 'prior'
     sp = D['spend']
     meta = sp['meta_est']
+    EO = not meta.get('actual')   # 2026-12-04: Meta is Heat actual (old locked account excluded entirely) -> no estimate styling
     tot_t, tot_p = sp['total'][T], sp['total'][P]
     li_t, li_p = sp['li'][T], sp['li'][P]
     lt, lp = D['li_total'][T], D['li_total'][P]
@@ -65,9 +66,9 @@ def build(wdir):
 
     # source economics table rows: label, spend this, prior, est?, books t/p, q t/p, scopes t/p
     src_rows = [
-        ('All sources', tot_t, tot_p, True, bk_t['strategy'], bk_p['strategy'], bk_t['q'], bk_p['q'], bk_t['scopes'], bk_p['scopes']),
+        ('All sources', tot_t, tot_p, EO, bk_t['strategy'], bk_p['strategy'], bk_t['q'], bk_p['q'], bk_t['scopes'], bk_p['scopes']),
         ('LinkedIn ads', li_t, li_p, False, chb(bk_t, 'LinkedIn ads', 'books'), chb(bk_p, 'LinkedIn ads', 'books'), chb(bk_t, 'LinkedIn ads', 'q'), chb(bk_p, 'LinkedIn ads', 'q'), sc(bk_t, 'LinkedIn ads'), sc(bk_p, 'LinkedIn ads')),
-        ('Meta ads', meta[T], meta[P], True, chb(bk_t, 'Meta ads', 'books'), chb(bk_p, 'Meta ads', 'books'), chb(bk_t, 'Meta ads', 'q'), chb(bk_p, 'Meta ads', 'q'), sc(bk_t, 'Meta ads'), sc(bk_p, 'Meta ads')),
+        ('Meta ads', meta[T], meta[P], EO, chb(bk_t, 'Meta ads', 'books'), chb(bk_p, 'Meta ads', 'books'), chb(bk_t, 'Meta ads', 'q'), chb(bk_p, 'Meta ads', 'q'), sc(bk_t, 'Meta ads'), sc(bk_p, 'Meta ads')),
         ('Organic (all)', None, None, False, org(bk_t, 'books'), org(bk_p, 'books'), org(bk_t, 'q'), org(bk_p, 'q'), sc(bk_t, 'Organic (probable LinkedIn)') + sc(bk_t, 'Organic other'), sc(bk_p, 'Organic (probable LinkedIn)') + sc(bk_p, 'Organic other')),
         ('No source', None, None, False, chb(bk_t, 'No source', 'books'), chb(bk_p, 'No source', 'books'), chb(bk_t, 'No source', 'q'), chb(bk_p, 'No source', 'q'), sc(bk_t, 'No source'), sc(bk_p, 'No source')),
     ]
@@ -84,7 +85,7 @@ def build(wdir):
     def kpi(label, val, d='', tag='', color=''):
         return f'<div class="glass card kpi"><div class="lbl">{label}{tag}</div><div class="v" style="{color}">{val}</div>{d}</div>'
 
-    EST = '<span class="tag est">estimate</span>'
+    EST = '<span class="tag est">estimate</span>' if EO else ''
     slides = []
 
     # 1 title
@@ -98,30 +99,30 @@ def build(wdir):
 
     # 2 week in one slide
     k = ''.join([
-        kpi('Total spend', money(tot_t, est=True), delta(tot_t, tot_p, 'none', lambda v: money(v, est=True)), EST),
+        kpi('Total spend', money(tot_t, est=EO), delta(tot_t, tot_p, 'none', lambda v: money(v, est=EO)), EST),
         kpi('LinkedIn clicks', f'{lt["clk"]:,}', delta(lt['clk'], lp['clk'], 'up', lambda v: f'{v:,}')),
         kpi('Free-report leads', f'{ld_t["total"]}', delta(ld_t['total'], ld_p['total'])),
         kpi('Strategy calls booked', f'{bk_t["strategy"]}', delta(bk_t['strategy'], bk_p['strategy'])),
         kpi('Qualified calls', f'{bk_t["q"]}', delta(bk_t['q'], bk_p['q']), color='color:var(--grn)'),
         kpi('Scopes booked', f'{bk_t["scopes"]}', delta(bk_t['scopes'], bk_p['scopes']), color='color:var(--amb)'),
-        kpi('Cost per book', money(tot_t / bk_t['strategy'], est=True), delta(tot_t / bk_t['strategy'], tot_p / bk_p['strategy'], 'down', lambda v: money(v, est=True))),
-        kpi('Cost per qualified', money(tot_t / bk_t['q'], est=True), delta(tot_t / bk_t['q'], tot_p / bk_p['q'], 'down', lambda v: money(v, est=True))),
+        kpi('Cost per book', money(tot_t / bk_t['strategy'], est=EO), delta(tot_t / bk_t['strategy'], tot_p / bk_p['strategy'], 'down', lambda v: money(v, est=EO))),
+        kpi('Cost per qualified', money(tot_t / bk_t['q'], est=EO), delta(tot_t / bk_t['q'], tot_p / bk_p['q'], 'down', lambda v: money(v, est=EO))),
     ])
     fl = ''.join(f'<div class="glass card flag {c}"><b>{t}</b><p>{p}</p></div>' for c, t, p in S['verdict_flags'])
     slides.append(f'''<section class="slide" data-title="The week">{top('The week in one slide')}
 <h2>{S['verdict_h']}</h2><p class="sub">{S['verdict_sub']}</p>
 <div class="col fill" style="justify-content:center;gap:18px"><div class="grid g4 big4">{k}</div><div class="grid g3">{fl}</div></div>
-<div class="src">Cost per book / qualified use total spend including the Meta estimate. Last week's calls have had a week longer to cancel, so cancels aren't compared.</div>
+<div class="src">{'Cost per book / qualified use total spend including the Meta estimate.' if EO else 'Cost per book / qualified use total lead-gen spend (LinkedIn + Meta Heat, actuals).'} Last week's calls have had a week longer to cancel, so cancels aren't compared.</div>
 {notes(*tx('week_notes', ['Lead with the verdict: qualified and Scopes up, spend +4%.', 'LinkedIn paid is the problem channel this week; Meta + organic carried it.']))}</section>''')
 
     # 3 spend & budgets
     bud = {b['name']: b['daily'] for b in D['budgets_now']}
     prosp = sum(v for n, v in bud.items() if n != 'rt-vsl')
     slides.append(f'''<section class="slide" data-title="Spend & budgets">{top('Spend & budgets')}
-<h2>{tx('spend_h', f"{money(tot_t, est=True)} spent, up {pct(tot_t, tot_p).lstrip('+')}. Prospecting now runs at ${prosp:.0f}/day.")}</h2>
-<p class="sub">{tx('spend_sub', f"LinkedIn actual {money(li_t)} ({pct(li_t, li_p)}), including {money(sp['li_rt'])} of new retargeting from Nov 11. Meta is an <b style=\"color:var(--amb)\">estimate</b> of {money(meta[T], est=True)} (${meta['per_day']}/day) because the account is locked.")}</p>
+<h2>{tx('spend_h', f"{money(tot_t, est=EO)} spent, up {pct(tot_t, tot_p).lstrip('+')}. Prospecting now runs at ${prosp:.0f}/day.")}</h2>
+<p class="sub">{tx('spend_sub', f"LinkedIn actual {money(li_t)} ({pct(li_t, li_p)}), including {money(sp['li_rt'])} of new retargeting from Nov 11. Meta is an <b style=\"color:var(--amb)\">estimate</b> of {money(meta[T], est=EO)} (${meta['per_day']}/day) because the account is locked.")}</p>
 <div class="grid g2 fill" style="grid-template-columns:1.05fr 1fr">
- <div class="glass card col"><div class="lbl">Spend by channel, this week vs last <span class="legend-est" style="margin-left:10px"></span><span class="hint">hatched = estimate</span></div><div class="chart"><canvas id="cSpend"></canvas></div></div>
+ <div class="glass card col"><div class="lbl">Spend by channel, this week vs last {'<span class="legend-est" style="margin-left:10px"></span><span class="hint">hatched = estimate</span>' if EO else ''}</div><div class="chart"><canvas id="cSpend"></canvas></div></div>
  <div class="glass card col"><div class="lbl">{tx('bud_lbl', 'LinkedIn daily budgets since Nov 12')}</div><div class="chart"><canvas id="cBud"></canvas></div>
  <p class="hint" style="margin-top:8px;font-size:13px;line-height:1.45">{S['budget_note']}</p></div>
 </div>
@@ -247,7 +248,7 @@ def build(wdir):
                 + f'<td>{money(s1, est=est) if s1 else "—"}</td><td>{L1 if L1 is not None else "—"} · {QL1 if QL1 is not None else "—"}</td><td>{b1} · {q1} <span class="hint">({b0} · {q0})</span></td><td>{c1} <span class="hint">({c0})</span></td></tr>')
     slides.append(f'''<section class="slide" data-title="Cost by source">{top('Cost per qualified call & per Scope')}
 <h2>{tx('cost_h', f"Meta is the cheapest paid source on the estimate. LinkedIn cost {money(per(li_t, chb(bk_t, 'LinkedIn ads', 'q')))} per qualified call.")}</h2>
-<p class="sub">All in: {money(tot_t / bk_t['q'], est=True)} per qualified call ({money(tot_p / bk_p['q'], est=True)}) and {money(tot_t / bk_t['scopes'], est=True)} per Scope ({money(tot_p / bk_p['scopes'], est=True)}). {tx('cost_sub_tail', f'LinkedIn spent {money(li_t)} for 0 last-touch Scopes. Meta figures use estimated spend.')}</p>
+<p class="sub">All in: {money(tot_t / bk_t['q'], est=EO)} per qualified call ({money(tot_p / bk_p['q'], est=EO)}) and {money(tot_t / bk_t['scopes'], est=EO)} per Scope ({money(tot_p / bk_p['scopes'], est=EO)}). {tx('cost_sub_tail', f'LinkedIn spent {money(li_t)} for 0 last-touch Scopes. Meta figures use estimated spend.')}</p>
 <div class="grid g2" style="grid-template-columns:1fr 1fr;flex:1;min-height:0">
  <div class="glass card col"><div class="lbl">Cost per qualified call (lower is better)</div><div class="chart"><canvas id="cCpq"></canvas></div></div>
  <div class="glass card col"><div class="lbl">Cost per Scope booked (lower is better)</div><div class="chart"><canvas id="cCps"></canvas></div></div>
@@ -435,6 +436,7 @@ def build(wdir):
     for r in bk_t['by_cr']:
         li_ads_books[r['cr']] = {'books': r['books'], 'q': r['q'], 'ch': r['ch']}
     CH = {
+        'meta_actual': not EO,
         'spend': {'li_prosp': [sp['li_prosp'], li_p], 'li_rt': [sp['li_rt'], 0], 'meta': [meta[T], meta[P]]},
         'bud': [[{'fr-winners-bg2-ss-sd-es': 'bg2 US', 'fr-winners-bg2-ss-sd-es-eu': 'bg2 EU', 'fr-winners-bg1-hc-rm-ml': 'bg1 US', 'static-test-US': 'static-test-US (ends Nov 15)', 'rt-vsl': 'rt-vsl retargeting', **X.get('bud_labels', {})}.get(b['name'], b['name']), b['daily']] for b in sorted(D['budgets_now'], key=lambda b: (b['name'] == 'rt-vsl', -b['daily']))],
         'leads': [[ch_short(c), ld_t['by_ch'].get(c, 0), ld_p['by_ch'].get(c, 0)] for c in ['LinkedIn ads', 'Meta ads', 'Organic (5 Ways report)', 'Other']],

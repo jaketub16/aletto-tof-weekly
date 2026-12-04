@@ -1,0 +1,155 @@
+{
+ "this": {
+  "posttext": 2,
+  "li_org_to_li_ads": 2
+ },
+ "prior": {
+  "posttext": 5,
+  "tagged": 2,
+  "li_org_to_li_ads": 7
+ },
+ "d30": {
+  "posttext": 10,
+  "tagged": 4,
+  "kept_org": 2,
+  "no_match": 11,
+  "li_org_to_li_ads": 14
+ },
+ "_people": [
+  [
+   "2026-11-04",
+   "Mike",
+   "no_match"
+  ],
+  [
+   "2026-11-05",
+   "Fredj",
+   "no_match"
+  ],
+  [
+   "2026-11-05",
+   "Harry",
+   "no_match"
+  ],
+  [
+   "2026-11-05",
+   "Luis",
+   "no_match"
+  ],
+  [
+   "2026-11-05",
+   "N",
+   "no_match"
+  ],
+  [
+   "2026-11-06",
+   "Matthew",
+   "no_match"
+  ],
+  [
+   "2026-11-09",
+   "Maria",
+   "no_match"
+  ],
+  [
+   "2026-11-10",
+   "Manuel",
+   "no_match"
+  ],
+  [
+   "2026-11-10",
+   "Marcus",
+   "no_match"
+  ],
+  [
+   "2026-11-10",
+   "Sean",
+   "no_match"
+  ],
+  [
+   "2026-11-11",
+   "Paul",
+   "no_match"
+  ],
+  [
+   "2026-11-12",
+   "Roy",
+   "tagged"
+  ],
+  [
+   "2026-11-13",
+   "Olivier",
+   "posttext"
+  ],
+  [
+   "2026-11-16",
+   "Kemi",
+   "kept_org"
+  ],
+  [
+   "2026-11-17",
+   "Bglen",
+   "posttext"
+  ],
+  [
+   "2026-11-17",
+   "Javier",
+   "kept_org"
+  ],
+  [
+   "2026-11-18",
+   "Roy",
+   "tagged"
+  ],
+  [
+   "2026-11-18",
+   "Vladyslav",
+   "posttext"
+  ],
+  [
+   "2026-11-20",
+   "Bertvan",
+   "posttext"
+  ],
+  [
+   "2026-11-22",
+   "Ronvd",
+   "posttext"
+  ],
+  [
+   "2026-11-23",
+   "Marc",
+   "posttext"
+  ],
+  [
+   "2026-11-23",
+   "Marc",
+   "tagged"
+  ],
+  [
+   "2026-11-24",
+   "Stephen",
+   "posttext"
+  ],
+  [
+   "2026-11-25",
+   "Danny",
+   "tagged"
+  ],
+  [
+   "2026-11-26",
+   "Andrew",
+   "posttext"
+  ],
+  [
+   "2026-11-28",
+   "E",
+   "posttext"
+  ],
+  [
+   "2026-11-30",
+   "Kimberly",
+   "posttext"
+  ]
+ ]
+}

@@ -171,6 +171,8 @@ def net(x):
     return 'Other referrer'
 
 
+from utm_scheme import heat_names, is_legacy_meta
+HEAT = heat_names(a.pack)
 cs = {}
 for f in sorted(glob.glob(os.path.join(a.pack, 'raw/ct/p*.json'))):
     d = lj(f); d = d.get('data', d)
@@ -189,6 +191,7 @@ for c in cs.values():
         nf = next((n for n in (net(x) for x in att if x is not fi) if n in ('Paid LinkedIn', 'Paid Meta')), nf)
     # 2026-11-20: paid/not-paid follows the shared lead rule (utm_scheme.classify_lead), so this table ties to the pack's lead channels
     cl = classify_lead(c)
+    if cl['ch'] == META_ADS and is_legacy_meta(cl.get('ad'), cl.get('adset'), HEAT): continue  # 2026-12-04: old locked Meta account never included
     if cl['ch'] == META_ADS: nf = 'Paid Meta'
     elif cl['ch'] in (LI_ADS, LI_POSTTEXT): nf = 'Paid LinkedIn (post-text link, untracked)' if cl['reason'].startswith('li_referrer') else 'Paid LinkedIn'
     elif nf.startswith('Paid'): nf = 'Direct / no referrer'

@@ -244,3 +244,26 @@ def classify_lead(contact):
     if '5 ways' in src.lower():
         return dict(ch=ORGANIC_5WAYS, adset='', ad='', reason='5ways_form_no_paid_signal', attr=first)
     return dict(ch=OTHER, adset='', ad='', reason='no_paid_signal', attr=first)
+
+
+# ---- 2026-12-04: Jake's Nov 30 rule - the old locked Meta account (act_1624265171591278) is never included in any report.
+# A Meta lead/booking whose ad or ad-set name is NOT one of the Heat account's (act_1679934240262053) names is legacy and is dropped.
+# Meta touches with no ad name (fbclid only) stay in as Meta (unattributed).
+def heat_names(pack):
+    import glob as _g, json as _j, os as _o
+    names = set()
+    for f in _g.glob(_o.path.join(pack, 'raw', 'meta_heat_ad_*.json')):
+        t = open(f).read(); i = t.find('['); j = t.rfind(']')
+        if i < 0: continue
+        try: rows = _j.loads(t[i:j + 1])
+        except Exception: continue
+        for r in rows:
+            if isinstance(r, dict):
+                for k in ('ad_name', 'adset_name'):
+                    if r.get(k): names.add(r[k].strip().upper())
+    return names
+
+
+def is_legacy_meta(ad, adset, names):
+    xs = [x.strip() for x in (ad, adset) if x and x.strip() and x.strip().lower() not in ('unattributed', 'null', 'none', 'unattributed (post-text link)')]
+    return bool(names) and bool(xs) and not any(x.upper() in names for x in xs)

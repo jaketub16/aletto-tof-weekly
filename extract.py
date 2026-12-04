@@ -103,3 +103,30 @@ if a.ga4:
     import subprocess, sys
     subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ga4_extract.py'), '--raw', a.ga4,
                     '--data', a.out, '--out', os.path.join(os.path.dirname(a.out), 'ga4.json')], check=True)
+
+# ---- 2026-12-04: Jake's Nov 30 rule - scrub legacy (old locked Meta account) ad/campaign names from ga4.json (public deck)
+if a.ga4:
+    import sys as _s
+    _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from utm_scheme import heat_names, is_legacy_meta
+    HEAT = heat_names(a.pack)
+    gp = os.path.join(os.path.dirname(a.out), 'ga4.json')
+    if HEAT and os.path.exists(gp):
+        G = json.load(open(gp))
+        G['by_ad'] = [r for r in G.get('by_ad', []) if not (r.get('source') == 'fb_ad' and is_legacy_meta(r.get('ad'), None, HEAT))]
+        tr = G.get('tracking', {})
+        for k in ('meta_campaign_in_medium', 'meta_campaigns'):
+            if k in tr: tr[k] = [c for c in tr[k] if c == 'paid_social' or not is_legacy_meta(c, None, HEAT)]
+        json.dump(G, open(gp, 'w'), indent=1)
+        print('ga4.json: legacy Meta names scrubbed')
+
+# ---- 2026-12-04: same rule for data.json - drop first-touch mentions of legacy Meta ads (the booking itself is Heat last touch)
+import re as _re, sys as _s2
+_s2.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from utm_scheme import heat_names as _hn, is_legacy_meta as _il
+_H = _hn(a.pack)
+if _H:
+    _t = open(a.out).read()
+    _t2 = _re.sub(r'; first touch Meta ads ([^)"]+)', lambda m_: '' if _il(m_.group(1).strip(), None, _H) else m_.group(0), _t)
+    if _t2 != _t:
+        open(a.out, 'w').write(_t2); print('data.json: legacy Meta first-touch names scrubbed')

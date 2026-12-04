@@ -17,16 +17,17 @@ T, P = S['total_spend']['this'], S['total_spend']['prior']
 b, bp = S['books']['this'], S['books']['prior']
 li, lip = S['li_total']['this'], S['li_total']['prior']
 L5 = open(os.path.join(a.last5k, 'last5k_output.txt')).read()
+ST = '' if S['meta_est'].get('actual') else '~'  # 2026-12-04: Meta is Heat actual, no estimate tilde
 checks = [
- ('total spend', '~' + m(T)), ('prior spend', '~' + m(P)), ('spend change', (lambda p_: ('+' if p_ > 0 else '') + str(p_) + '%')(round((T - P) / P * 100))),
+ ('total spend', ST + m(T)), ('prior spend', ST + m(P)), ('spend change', (lambda p_: ('+' if p_ > 0 else '') + str(p_) + '%')(round((T - P) / P * 100))),
  ('LinkedIn spend', m(li['spend'])), ('LinkedIn 2dp', '$' + format(li['spend'], ',.2f')), ('retargeting', m(S['li_rt_this'])),
- ('Meta est', '~' + m(S['meta_est']['this'])), ('clicks', str(li['clk'])), ('prior clicks', str(lip['clk'])),
+ ('Meta est', ST + m(S['meta_est']['this'])), ('clicks', str(li['clk'])), ('prior clicks', str(lip['clk'])),
  ('CTR', f"{li['ctr']}%"), ('CPC', f"${li['cpc']:.2f}"), ('CPM', f"${li['cpm']:.0f}"), ('prior CPM', f"${lip['cpm']:.0f}"),
  ('report leads', str(S['leads']['this']['total'])), ('prior leads', str(S['leads']['prior']['total'])),
- ('LI/Meta/organic leads', f"{S['leads']['this']['by_ch']['LinkedIn ads']} / {S['leads']['this']['by_ch']['Meta ads']} / {S['leads']['this']['by_ch']['Organic (5 Ways report)']}"),
+ ('LI/Meta/organic leads', f"{S['leads']['this']['by_ch']['LinkedIn ads']} / {S['leads']['this']['by_ch']['Meta ads']} / {S['leads']['this']['by_ch'].get('Organic (5 Ways report)', 0)}"),
  ('lead→book', f"{S['funnel']['this']['lead_to_book']}%"), ('books', str(b['strategy'])), ('qualified', str(b['q'])), ('scopes', str(b['scopes'])),
- ('$/book', '~' + m(T / b['strategy'])), ('$/qualified', '~' + m(T / b['q'])), ('prior $/qualified', '~' + m(P / bp['q'])),
- ('LI $/qualified', m(li['spend'] / b['by_ch']['LinkedIn ads']['q'])), ('Meta $/qualified', '~' + m(S['meta_est']['this'] / b['by_ch']['Meta ads']['q'])),
+ ('$/book', ST + m(T / b['strategy'])), ('$/qualified', ST + m(T / b['q'])), ('prior $/qualified', ST + m(P / bp['q'])),
+ ('LI $/qualified', m(li['spend'] / b['by_ch']['LinkedIn ads']['q'])), ('Meta $/qualified', (ST + m(S['meta_est']['this'] / b['by_ch']['Meta ads']['q'])) if b['by_ch']['Meta ads']['q'] else '—'),
  ('Meta books/q', f"Meta {b['by_ch']['Meta ads']['books']} books / {b['by_ch']['Meta ads']['q']} qualified"),
  ('LI books/q', f"LinkedIn ads {b['by_ch']['LinkedIn ads']['books']} / {b['by_ch']['LinkedIn ads']['q']} ({bp['by_ch']['LinkedIn ads']['books']} / {bp['by_ch']['LinkedIn ads']['q']})"),
 ]
@@ -44,6 +45,12 @@ WEEK = {
    ('deadcold $/asked', '$906'), ('coldgraveyard spend', '$617'), ('deadcold spend', '$480'), ('COLD-EMAIL-REPUTATION spend', '$142'),
    ('VSL visitors', '260 VSL visitors (292)'), ('booking event', '32 events / 17 users'), ('LI $/qualified call', '$113 per qualified call ($208)'),
    ('Scopes', '9 Scopes'), ('hot post views', '1,003 views')],
+ '2026-12-04': [('LinkedIn budgets now', '$208/day'), ('Heat actual', '$1,052'), ('prior Heat restated', '$1,286'), ('MTD lead-gen', '$1,128'), ('Dec pace', '~$11.7k'),
+   ('bg2 US strict $/asked', '$722'), ('bg2 US any $/asked', '$562'), ('bg2 EU strict $/asked', '$1,011'), ('bg2 EU any $/asked', '$842'),
+   ('coldgraveyard strict $/asked', '$538'), ('coldgraveyard any $/asked', '$471'), ('deadcold $/asked', '$906'),
+   ('coldgraveyard spend', '$650'), ('deadcold spend', '$439'), ('COLD-EMAIL-REPUTATION spend', '$257'), ('HARD-TO-REACH spend', '$173'),
+   ('VSL visitors', '246 VSL visitors (262)'), ('booking event', '25 events / 15 users'), ('$/Scope all-in', '$485 per Scope'),
+   ('LI $/Scope', '$457'), ('Meta $/Scope', '$526'), ('14d LI $/Scope', '$304'), ('14d Meta $/Scope', '$779'), ('hot post ER', '5.71%'), ('Scopes', '5 Scopes')],
 }
 checks += WEEK.get(a.date, [])
 # ---- content slides (content.json from content_extract.py)
@@ -116,7 +123,7 @@ if a.ga4:
     checks += [('GA4 VSL visitors this week', f'{vt} VSL visitors ({vp}'), ('GA4 report-page visitors', f'{ot:,} visitors'),
                ('VSL→book overall', pct1(b['strategy'], vt)), ('VSL→book prior', pct1(bp['strategy'], vp)),
                ('VSL→book LinkedIn ads', pct1(bc['LinkedIn ads']['books'], srcu['li'])), ('VSL→book Meta', pct1(bc['Meta ads']['books'], srcu['meta'])),
-               ('VSL→book LinkedIn organic', pct1(bc['Organic (probable LinkedIn)']['books'], srcu['lio'])), ('VSL→book everything else', pct1(rest_books, srcu['rest'])),
+               ('VSL→book LinkedIn organic', pct1(bc.get('Organic (probable LinkedIn)', {'books': 0})['books'], srcu['lio']) if srcu.get('lio') else '0'), ('VSL→book everything else', pct1(rest_books, srcu['rest'])),
                ('report page→VSL', pct1(vt, ot)), ('visitor→lead', pct1(S['leads']['this']['total'], ot)),
                ('VSL slide present', 'VSL throughput by source'),
                ('VSL gap removed', 'ok' if 'VSL visitors not tracked' not in txt and "bar can't be checked" not in txt and "VSL and report-page visitors aren't tracked" not in txt else '__VSL_GAP_STILL_SHOWN__')]
@@ -131,7 +138,9 @@ L5PAT = {'2026-11-13': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5002 Strats 31 
  '2026-11-20': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5008 Strats 29 asked 7 scopes 6 \$/asked \$715', '$715'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 spend \$5056 Strats 41 asked 5 scopes 5 \$/asked \$1011', '$1,011'),
                 (r'coldgraveyard 1304484614\s+\$3230\.33 \| LT S16 A5 Sc4 \$646/ask', '$646'), (r'deadcold 1534286044\s+\$4556\.22 \| LT S37 A5 Sc5 \$911/ask', '$911')],
  '2026-11-27': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5052 Strats 34 asked 9 scopes 8 \$/asked \$561', '$561'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 spend \$5001 Strats 43 asked 6 scopes 6 \$/asked \$834', '$834'),
-                (r'coldgraveyard 1304484614\s+\$3524\.68 \| LT S20 A6 Sc6 \$587/ask', '$587'), (r'deadcold 1534286044\s+\$4532\.39 \| LT S37 A5 Sc5 \$906/ask', '$906')]}
+                (r'coldgraveyard 1304484614\s+\$3524\.68 \| LT S20 A6 Sc6 \$587/ask', '$587'), (r'deadcold 1534286044\s+\$4532\.39 \| LT S37 A5 Sc5 \$906/ask', '$906')],
+ '2026-12-04': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5056 Strats 30 asked 9 scopes 9 \$/asked \$562', '$562'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 spend \$5053 Strats 42 asked 6 scopes 6 \$/asked \$842', '$842'),
+                (r'coldgraveyard 1304484614\s+\$3765\.51 \| LT S19 A7 Sc7 \$538/ask', '$538'), (r'deadcold 1534286044\s+\$4529\.62 \| LT S37 A5 Sc5 \$906/ask', '$906')]}
 for pat, want in L5PAT.get(a.date, []):
     checks.append(('last5k source has ' + want, want if re.search(pat, L5) else '__MISSING_IN_SOURCE__'))
 fail = 0
