@@ -78,3 +78,11 @@ One shared rule for GHL leads: `utm_scheme.classify_lead(contact)`. The pack's `
 - content_extract.py skips `test`-tagged contacts and uses `utm_scheme.classify_lead` for paid vs not paid, so the content lead table ties to the pack's lead channels.
 - verify.py: week-specific literal checks live in `WEEK[date]` and `L5PAT[date]`; add this week's before running.
 - `ga4_raw/*/hyros_d30_extra.json` holds prospect emails and is git-ignored (the repo is public). Never commit it.
+
+## 2026-12-11 changes (calls from GHL calendars)
+- The old call-list API no longer answers, so the pack builds `raw/hyros_this.json`, `hyros_prior.json` and `hyros_d30_extra.json` itself with `friday-pack-<dates>/ghl_calls.py` from the GHL calendars (Strategy = main, sdr, extended, bot; Scope = scope). Same file shape as before, so every script runs unchanged. Booking day = appointment dateAdded in ET; cancelled/invalid → CANCELLED, noshow → NO_SHOW, else QUALIFIED. Each call carries `bookedVia` (GHL createdBy.source). Restate the prior week the same way.
+- VSL → book % now uses **self-booked** Strats only (`bookedVia == booking_widget`); rep-booked calls (contact page / mobile app) are left out. `summary.json` books carry `self_booked` and `by_ch_self`; ga4_extract and verify.py use them when present.
+- Ryze returns GA4 and Meta reports as compact columns (`{columns, rows, total_rows, truncated}`). Save the raw text under `ga4_raw/<date>/_ryze/` (git-ignored) and convert with `ga4_ryze_convert.py` (refuses truncated output; split big queries by page).
+- last5k (li-trim): also reads the pack's GHL-calendar calls and merges the same person under two emails (same name, Strat within a day).
+- build.py: organic-calls table label, hint and source line are `text` keys (`org_tbl_lbl`, `org_hint_tail`, `org_src`).
+- Quill brief lives in `weeks/<date>/quill_brief.md` and is git-ignored (internal handoff).

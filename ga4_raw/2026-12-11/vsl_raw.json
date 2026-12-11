@@ -1,0 +1,484 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "sessionManualAdContent"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "totalUsers"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "linkedin"
+    },
+    {
+     "value": "deadcold"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "84"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "linkedin"
+    },
+    {
+     "value": "coldgraveyard"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "74"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "37"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "(direct)"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "HARD-TO-REACH-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "email"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "COLD-EMAIL-REPUTATION-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "VSL-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "2013SELLING-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "linkedin"
+    },
+    {
+     "value": "2013selling_v2_inmails"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "linkedin"
+    },
+    {
+     "value": "robertwray2"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "100K-DEALS-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "COLDISDEAD-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "email"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "facebook.com"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "DOADSWORK-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "RICHLEADS-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "TRAILER-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "(direct)"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "facebook.com"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "B2BSALESCHANGED-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "GOOGLESPAM-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "LIADS-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "MANIPULATION-RT"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "NOTYOURFAULT-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "TRADESHOW-T1203-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "fb_ad"
+    },
+    {
+     "value": "VENDORS5-T1203-AD"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "linkedin"
+    },
+    {
+     "value": "RT-testimonial-reel-2026-11-09"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "m.facebook.com"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 31,
+ "_source": "Ryze google_analytics__runRawReport (compact), converted by ga4_ryze_convert.py"
+}

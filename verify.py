@@ -45,6 +45,12 @@ WEEK = {
    ('deadcold $/asked', '$906'), ('coldgraveyard spend', '$617'), ('deadcold spend', '$480'), ('COLD-EMAIL-REPUTATION spend', '$142'),
    ('VSL visitors', '260 VSL visitors (292)'), ('booking event', '32 events / 17 users'), ('LI $/qualified call', '$113 per qualified call ($208)'),
    ('Scopes', '9 Scopes'), ('hot post views', '1,003 views')],
+ '2026-12-11': [('LinkedIn budgets now', '$280/day'), ('Heat actual', '$1,605'), ('MTD lead-gen', '$4,802'), ('Dec pace', '~$15.8k'),
+   ('bg2 US strict $/asked', '$715'), ('bg2 EU strict $/asked', '$722'), ('coldgraveyard $/asked', '$622'), ('deadcold $/asked', '$668'),
+   ('coldgraveyard spend', '$1,083'), ('deadcold spend', '$743'), ('COLD-EMAIL-REPUTATION spend', '$341'), ('HARD-TO-REACH spend', '$298'),
+   ('VSL visitors', '281 VSL visitors (248)'), ('$/Scope all-in', '$612 per Scope'), ('LI $/Scope', '$690'), ('Meta $/Scope', '$1,605'),
+   ('14d LI $/Scope', '$574'), ('14d Meta $/Scope', '$664'), ('hot post impressions', '103,391'), ('Scopes', '6 Scopes'),
+   ('Heat cold spend', '$1,406'), ('RT spend', '$198'), ('LI $/qualified call', '$159 per qualified call ($274)')],
  '2026-12-04': [('LinkedIn budgets now', '$208/day'), ('Heat actual', '$1,052'), ('prior Heat restated', '$1,286'), ('MTD lead-gen', '$1,128'), ('Dec pace', '~$11.7k'),
    ('bg2 US strict $/asked', '$722'), ('bg2 US any $/asked', '$562'), ('bg2 EU strict $/asked', '$1,011'), ('bg2 EU any $/asked', '$842'),
    ('coldgraveyard strict $/asked', '$538'), ('coldgraveyard any $/asked', '$471'), ('deadcold $/asked', '$906'),
@@ -116,12 +122,17 @@ if a.ga4:
         _mv = min(srcu.get('lio_ref', 0), round(srcu.get('lio_ref', 0) * _lp / _la)) if _la else 0
         srcu['lio'] -= _mv; srcu['li'] = srcu.get('li', 0) + _mv
     bc = {k: dict(v) for k, v in b['by_ch'].items()}
+    # 2026-12-11: books basis = self-booked Strats (GHL booking widget) when the pack carries them (calls from GHL calendars)
+    SELF = b.get('self_booked') is not None
+    if SELF:
+        bc = {k: {'books': v} for k, v in b['by_ch_self'].items()}
+        for k in ('LinkedIn ads', 'Meta ads'): bc.setdefault(k, {'books': 0})
     if os.path.exists(os.path.join(a.ga4, 'books_resplit.json')):
         _bm = min(json.load(open(os.path.join(a.ga4, 'books_resplit.json'))).get('this', {}).get('li_org_to_li_ads', 0), bc.get('Organic (probable LinkedIn)', {}).get('books', 0))
         bc.setdefault('Organic (probable LinkedIn)', {'books': 0})['books'] -= _bm; bc.setdefault('LinkedIn ads', {'books': 0})['books'] += _bm
     rest_books = bc.get('Organic other', {}).get('books', 0) + bc.get('No source', {}).get('books', 0)
     checks += [('GA4 VSL visitors this week', f'{vt} VSL visitors ({vp}'), ('GA4 report-page visitors', f'{ot:,} visitors'),
-               ('VSL→book overall', pct1(b['strategy'], vt)), ('VSL→book prior', pct1(bp['strategy'], vp)),
+               ('VSL→book overall', pct1(b['self_booked'] if SELF else b['strategy'], vt)), ('VSL→book prior', pct1(bp['self_booked'] if SELF else bp['strategy'], vp)),
                ('VSL→book LinkedIn ads', pct1(bc['LinkedIn ads']['books'], srcu['li'])), ('VSL→book Meta', pct1(bc['Meta ads']['books'], srcu['meta'])),
                ('VSL→book LinkedIn organic', pct1(bc.get('Organic (probable LinkedIn)', {'books': 0})['books'], srcu['lio']) if srcu.get('lio') else '0'), ('VSL→book everything else', pct1(rest_books, srcu['rest'])),
                ('report page→VSL', pct1(vt, ot)), ('visitor→lead', pct1(S['leads']['this']['total'], ot)),
@@ -130,8 +141,8 @@ if a.ga4:
     checks[-1] = (checks[-1][0], 'VSL throughput by source') if checks[-1][1] == 'ok' else checks[-1]
     ex = os.path.join(a.ga4, 'hyros_d30_extra.json')
     if os.path.exists(ex):
-        t_ = open(ex).read(); n30 = sum('Strategy' in x['name'] for x in json.loads(t_[t_.find('{'):t_.rfind('}') + 1])['result'])
-        tot30 = n30 + b['strategy'] + bp['strategy']; v30 = int(pgs[('/freetraining-1-7481', 'd30')][0])
+        t_ = open(ex).read(); n30 = sum('Strategy' in x['name'] and (not SELF or x.get('bookedVia') == 'booking_widget') for x in json.loads(t_[t_.find('{'):t_.rfind('}') + 1])['result'])
+        tot30 = n30 + (b['self_booked'] + bp['self_booked'] if SELF else b['strategy'] + bp['strategy']); v30 = int(pgs[('/freetraining-1-7481', 'd30')][0])
         checks += [('30-day books', str(tot30)), ('30-day VSL→book', pct1(tot30, v30)), ('30-day VSL visitors', f'{v30:,}')]
 # last5k text cross-checks
 L5PAT = {'2026-11-13': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5002 Strats 31 asked 6 scopes 4 \$/asked \$834', '$834'), (r'bg1 US \(hc-rm-ml\) 700616844 spend \$5039 Strats 31 asked 5 scopes 3 \$/asked \$1008', '$1,008'), (r'deadcold 1534286044\s+\$4570\.30 \| LT S35 A6 Sc6 \$762/ask', '$762')],
@@ -140,7 +151,9 @@ L5PAT = {'2026-11-13': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5002 Strats 31 
  '2026-11-27': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5052 Strats 34 asked 9 scopes 8 \$/asked \$561', '$561'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 spend \$5001 Strats 43 asked 6 scopes 6 \$/asked \$834', '$834'),
                 (r'coldgraveyard 1304484614\s+\$3524\.68 \| LT S20 A6 Sc6 \$587/ask', '$587'), (r'deadcold 1534286044\s+\$4532\.39 \| LT S37 A5 Sc5 \$906/ask', '$906')],
  '2026-12-04': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5056 Strats 30 asked 9 scopes 9 \$/asked \$562', '$562'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 spend \$5053 Strats 42 asked 6 scopes 6 \$/asked \$842', '$842'),
-                (r'coldgraveyard 1304484614\s+\$3765\.51 \| LT S19 A7 Sc7 \$538/ask', '$538'), (r'deadcold 1534286044\s+\$4529\.62 \| LT S37 A5 Sc5 \$906/ask', '$906')]}
+                (r'coldgraveyard 1304484614\s+\$3765\.51 \| LT S19 A7 Sc7 \$538/ask', '$538'), (r'deadcold 1534286044\s+\$4529\.62 \| LT S37 A5 Sc5 \$906/ask', '$906')],
+ '2026-12-11': [(r'bg2 US \(ss-sd-es\) 732802984 window 2026-10-31 -> 2026-12-10 spend \$5006\.25\n  lt   Strats 29 asked 7 scopes 7  \$/asked \$715', '$715'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 window 2026-10-19 -> 2026-12-10 spend \$5051\.40\n  lt   Strats 39 asked 7 scopes 6  \$/asked \$722', '$722'),
+                (r'coldgraveyard 1304484614\s+\$4355\.47 \| LT S26 A7 Sc7 \$622/ask', '$622'), (r'deadcold 1534286044\s+\$4674\.20 \| LT S39 A7 Sc6 \$668/ask', '$668')]}
 for pat, want in L5PAT.get(a.date, []):
     checks.append(('last5k source has ' + want, want if re.search(pat, L5) else '__MISSING_IN_SOURCE__'))
 fail = 0

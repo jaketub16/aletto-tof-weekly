@@ -1,0 +1,928 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "pagePath"
+  },
+  {
+   "name": "dateRange"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "totalUsers"
+  },
+  {
+   "name": "newUsers"
+  },
+  {
+   "name": "sessions"
+  },
+  {
+   "name": "screenPageViews"
+  },
+  {
+   "name": "userEngagementDuration"
+  },
+  {
+   "name": "engagedSessions"
+  },
+  {
+   "name": "keyEvents"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4600"
+    },
+    {
+     "value": "4374"
+    },
+    {
+     "value": "5136"
+    },
+    {
+     "value": "5827"
+    },
+    {
+     "value": "90798"
+    },
+    {
+     "value": "1904"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1130"
+    },
+    {
+     "value": "230"
+    },
+    {
+     "value": "1358"
+    },
+    {
+     "value": "1336"
+    },
+    {
+     "value": "72402"
+    },
+    {
+     "value": "847"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1079"
+    },
+    {
+     "value": "987"
+    },
+    {
+     "value": "1136"
+    },
+    {
+     "value": "1306"
+    },
+    {
+     "value": "19347"
+    },
+    {
+     "value": "432"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "814"
+    },
+    {
+     "value": "747"
+    },
+    {
+     "value": "862"
+    },
+    {
+     "value": "1015"
+    },
+    {
+     "value": "15071"
+    },
+    {
+     "value": "307"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "281"
+    },
+    {
+     "value": "41"
+    },
+    {
+     "value": "327"
+    },
+    {
+     "value": "337"
+    },
+    {
+     "value": "16270"
+    },
+    {
+     "value": "210"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "248"
+    },
+    {
+     "value": "97"
+    },
+    {
+     "value": "264"
+    },
+    {
+     "value": "273"
+    },
+    {
+     "value": "11744"
+    },
+    {
+     "value": "143"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/ai-growth-funnel"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "193"
+    },
+    {
+     "value": "135"
+    },
+    {
+     "value": "247"
+    },
+    {
+     "value": "273"
+    },
+    {
+     "value": "8661"
+    },
+    {
+     "value": "102"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "188"
+    },
+    {
+     "value": "178"
+    },
+    {
+     "value": "194"
+    },
+    {
+     "value": "220"
+    },
+    {
+     "value": "3616"
+    },
+    {
+     "value": "78"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "187"
+    },
+    {
+     "value": "171"
+    },
+    {
+     "value": "200"
+    },
+    {
+     "value": "240"
+    },
+    {
+     "value": "1794"
+    },
+    {
+     "value": "58"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/training-free"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "83"
+    },
+    {
+     "value": "25"
+    },
+    {
+     "value": "148"
+    },
+    {
+     "value": "191"
+    },
+    {
+     "value": "1822"
+    },
+    {
+     "value": "79"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "67"
+    },
+    {
+     "value": "63"
+    },
+    {
+     "value": "72"
+    },
+    {
+     "value": "91"
+    },
+    {
+     "value": "540"
+    },
+    {
+     "value": "15"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-6114"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "65"
+    },
+    {
+     "value": "38"
+    },
+    {
+     "value": "76"
+    },
+    {
+     "value": "76"
+    },
+    {
+     "value": "3090"
+    },
+    {
+     "value": "31"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/free-api"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "60"
+    },
+    {
+     "value": "45"
+    },
+    {
+     "value": "68"
+    },
+    {
+     "value": "84"
+    },
+    {
+     "value": "977"
+    },
+    {
+     "value": "23"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "57"
+    },
+    {
+     "value": "53"
+    },
+    {
+     "value": "59"
+    },
+    {
+     "value": "70"
+    },
+    {
+     "value": "735"
+    },
+    {
+     "value": "27"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/ai-growth-funnel"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "48"
+    },
+    {
+     "value": "31"
+    },
+    {
+     "value": "52"
+    },
+    {
+     "value": "56"
+    },
+    {
+     "value": "1210"
+    },
+    {
+     "value": "22"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "47"
+    },
+    {
+     "value": "43"
+    },
+    {
+     "value": "49"
+    },
+    {
+     "value": "61"
+    },
+    {
+     "value": "2010"
+    },
+    {
+     "value": "21"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "38"
+    },
+    {
+     "value": "46"
+    },
+    {
+     "value": "54"
+    },
+    {
+     "value": "415"
+    },
+    {
+     "value": "13"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/ai-growth-funnel"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "18"
+    },
+    {
+     "value": "32"
+    },
+    {
+     "value": "34"
+    },
+    {
+     "value": "1066"
+    },
+    {
+     "value": "12"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/training-free"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "24"
+    },
+    {
+     "value": "8"
+    },
+    {
+     "value": "41"
+    },
+    {
+     "value": "51"
+    },
+    {
+     "value": "525"
+    },
+    {
+     "value": "16"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/training-free"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "23"
+    },
+    {
+     "value": "37"
+    },
+    {
+     "value": "371"
+    },
+    {
+     "value": "16"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-6114"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "7"
+    },
+    {
+     "value": "16"
+    },
+    {
+     "value": "17"
+    },
+    {
+     "value": "28"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-6114"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "7"
+    },
+    {
+     "value": "11"
+    },
+    {
+     "value": "10"
+    },
+    {
+     "value": "112"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "11"
+    },
+    {
+     "value": "8"
+    },
+    {
+     "value": "499"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/free-api"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "7"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/free-api"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "15"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "168"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  }
+ ],
+ "rowCount": 27,
+ "_source": "Ryze google_analytics__runRawReport (compact), converted by ga4_ryze_convert.py"
+}

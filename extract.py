@@ -50,7 +50,7 @@ D['budgets_now'] = bud
 
 # ---- leads, books, funnel
 D['leads'] = {w: {k: S['leads'][w][k] for k in ('total', 'by_ch', 'qlead', 'qlead_by_ch', 'li_utm', 'meta_utm', 'by_day') if k in S['leads'][w]} for w in ('this', 'prior')}
-D['books'] = {w: {k: S['books'][w].get(k) for k in ('strategy', 'people', 'q', 'unk', 'by_ch', 'by_cr', 'scopes', 'scopes_by_ch', 'scope_list')} for w in ('this', 'prior')}
+D['books'] = {w: {k: S['books'][w].get(k) for k in ('strategy', 'people', 'q', 'unk', 'by_ch', 'by_cr', 'scopes', 'scopes_by_ch', 'scope_list', 'self_booked', 'by_ch_self', 'roster')} for w in ('this', 'prior')}
 D['funnel'] = S['funnel']
 
 # ---- content (Zernio)

@@ -1,0 +1,748 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "pagePath"
+  },
+  {
+   "name": "deviceCategory"
+  },
+  {
+   "name": "dateRange"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "totalUsers"
+  },
+  {
+   "name": "sessions"
+  },
+  {
+   "name": "userEngagementDuration"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3216"
+    },
+    {
+     "value": "3450"
+    },
+    {
+     "value": "36583"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1374"
+    },
+    {
+     "value": "1664"
+    },
+    {
+     "value": "54037"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "768"
+    },
+    {
+     "value": "790"
+    },
+    {
+     "value": "9251"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "582"
+    },
+    {
+     "value": "640"
+    },
+    {
+     "value": "28570"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "544"
+    },
+    {
+     "value": "714"
+    },
+    {
+     "value": "43825"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "463"
+    },
+    {
+     "value": "472"
+    },
+    {
+     "value": "5531"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "351"
+    },
+    {
+     "value": "390"
+    },
+    {
+     "value": "9495"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "307"
+    },
+    {
+     "value": "344"
+    },
+    {
+     "value": "10096"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "154"
+    },
+    {
+     "value": "160"
+    },
+    {
+     "value": "3059"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "151"
+    },
+    {
+     "value": "160"
+    },
+    {
+     "value": "6630"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "128"
+    },
+    {
+     "value": "165"
+    },
+    {
+     "value": "9640"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "124"
+    },
+    {
+     "value": "128"
+    },
+    {
+     "value": "4475"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "123"
+    },
+    {
+     "value": "135"
+    },
+    {
+     "value": "7269"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "47"
+    },
+    {
+     "value": "49"
+    },
+    {
+     "value": "548"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "43"
+    },
+    {
+     "value": "1942"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "34"
+    },
+    {
+     "value": "34"
+    },
+    {
+     "value": "557"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "tablet"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "23"
+    },
+    {
+     "value": "27"
+    },
+    {
+     "value": "178"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    },
+    {
+     "value": "187"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    },
+    {
+     "value": "68"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "7"
+    },
+    {
+     "value": "490"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "tablet"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "tablet"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "tablet"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "45"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "168"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "tablet"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "desktop"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "tablet"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "mobile"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  }
+ ],
+ "rowCount": 30,
+ "_source": "Ryze google_analytics__runRawReport (compact), converted by ga4_ryze_convert.py"
+}

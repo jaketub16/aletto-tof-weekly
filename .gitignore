@@ -4,3 +4,6 @@ __pycache__/
 ga4_raw/*/hyros_d30_extra.json
 ga4_raw/*/hyros_d30_extra_unfiltered.json
 ga4_raw/*/*_unfiltered.json
+ga4_raw/*/_ryze/
+weeks/*/quill_brief.md
+quill_brief_*.md

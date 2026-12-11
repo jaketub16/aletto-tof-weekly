@@ -66,6 +66,7 @@ def hyros_extra(path):
     out = C.Counter(); n = 0
     for x in R:
         if 'Strategy' not in x['name']: continue
+        if 'bookedVia' in x and x['bookedVia'] != 'booking_widget': continue  # 2026-12-11: self-booked only (GHL-built file)
         n += 1; out[channel(x.get('lastSource'))] += 1
     return n, dict(out), len(R)
 
@@ -83,9 +84,16 @@ def main():
                              'engaged_sessions': int(r['engagedSessions']), 'key_events': r['keyEvents']}
     pg = lambda path, w, k='users': G['pages'].get(path, {}).get(w, {}).get(k, 0)
     # ---- books (Hyros): this/prior from data.json, d30 = extra + prior + this
-    bk = {w: {'total': D['books'][w]['strategy'], 'by': C.Counter()} for w in ('this', 'prior')}
+    # 2026-12-11: books now come from GHL calendars. VSL -> book uses SELF-booked Strats only (lead booked in the calendar
+    # widget on the VSL/booking page, GHL createdBy.source = booking_widget); rep-booked calls (SDR, reschedules) never saw the VSL.
+    SELF = all(D['books'][w].get('by_ch_self') is not None for w in ('this', 'prior'))
+    bk = {w: {'total': D['books'][w]['self_booked'] if SELF else D['books'][w]['strategy'], 'by': C.Counter()} for w in ('this', 'prior')}
     for w in ('this', 'prior'):
-        for ch, v in D['books'][w]['by_ch'].items(): bk[w]['by'][HY.get(ch, 'rest')] += v['books']
+        if SELF:
+            for ch, v in D['books'][w]['by_ch_self'].items(): bk[w]['by'][HY.get(ch, 'rest')] += v
+        else:
+            for ch, v in D['books'][w]['by_ch'].items(): bk[w]['by'][HY.get(ch, 'rest')] += v['books']
+    G['books_basis'] = 'self-booked Strats (GHL calendar widget)' if SELF else 'all Strat bookings'
     if os.path.exists(J('hyros_d30_extra.json')):
         n, by, nraw = hyros_extra(J('hyros_d30_extra.json'))
         b30 = C.Counter(); [b30.update({HY.get(k, 'rest'): v}) for k, v in by.items()]

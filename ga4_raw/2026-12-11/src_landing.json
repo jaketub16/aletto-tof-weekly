@@ -1,0 +1,214 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "pagePath"
+  },
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "landingPage"
+  },
+  {
+   "name": "dateRange"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "totalUsers"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "53"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "d30"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "prior"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "linkedin.com"
+    },
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "this"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "0"
+    }
+   ]
+  }
+ ],
+ "rowCount": 9,
+ "_source": "Ryze google_analytics__runRawReport (compact), converted by ga4_ryze_convert.py"
+}
