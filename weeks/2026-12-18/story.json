@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-18",
+ "title_date": "Fri Dec 18, 2026",
+ "week_label": "Fri Dec 11 – Thu Dec 17, 2026 (ET)",
+ "prior_label": "Dec 4 – Dec 10",
+ "verdict_h": "Spend down 6%, Strategy calls flat at 24, Scopes 4 ($861/Scope). Meta Heat bounced back to 2 Scopes ($724/Scope).",
+ "verdict_sub": "Spend $3,444 ($3,674), all actuals. 24 Strategy calls (25), 15 qualified (19), 4 Scopes (6). LinkedIn ads: 14 calls / 11 qualified / 2 Scopes on $1,996 ($998 per Scope). Meta Heat: 9 calls / 3 qualified / 2 Scopes on $1,448 ($724 per Scope). VSL → self-booked call held at 5.8% (5.7%), above the 2–5% bar. MTD Dec 1–17 is $8,246, pacing $15.0k/mo inside Jake's $15k–$18k target.",
+ "verdict_flags": [
+  [
+   "g",
+   "Meta Heat: COLD-EMAIL-REPUTATION & RT delivered 2 Scopes",
+   "$1,448 (-10%) → 32 leads (22 qualified, $66/q), 9 calls / 3 qualified, 2 Scopes: David G. (COLD-EMAIL-REPUTATION, $332 this week / $363 per Scope since launch) and Constantin A. (100K-DEALS-RT, $142 this week / $367 per Scope since launch)."
+  ],
+  [
+   "a",
+   "LinkedIn: coldgraveyard under $600 on last $5k; weekly Scopes dipped to 2",
+   "$1,996 (-4%) → 110 leads (54 qualified, $37/q), 14 calls / 11 qualified ($181 per qualified call), 2 Scopes (Berkeley B. on coldgraveyard, Alan R. unattributed). Last $5k: coldgraveyard is $572 per Scope-asked (8 Scopes); deadcold is $934/ask (5 asked, 4 Scopes). rt-vsl paused Dec 16."
+  ],
+  [
+   "g",
+   "Spend pace: $15.0k/mo, right inside $15k–$18k",
+   "Dec 1–17: $8,246 lead-gen ($4,756 LinkedIn + $3,490 Meta Heat; brand excluded). Pacing $15,037 for December ($15,252 at the last 7 days' $492/day). Active LinkedIn budget is now $260/day after pausing rt-vsl."
+  ]
+ ],
+ "budget_note": "Read live Fri Dec 18 ~09:00 Madrid (read-only): bg2 US $160 + bg2 EU $100 = $260/day active on LinkedIn (rt-vsl paused Dec 16 with Jake's approval; bg1 US and static-test-US remain paused). Meta Heat ran $142–$268/day lead-gen across cold ad sets and RT.",
+ "winners": [
+  [
+   "COLD-EMAIL-REPUTATION",
+   "Meta · Heat cold",
+   "$332 · 11 leads / 9 qualified ($37/q) · <b>3 calls / 3 qualified ($111/qStrat)</b> · <b>David G.'s Scope</b>. Since launch (Nov 19): $1,089 → 28 leads / 17 q, 8 Strats / 5 q, <b>3 Scopes ($363/Scope)</b>."
+  ],
+  [
+   "RT (100K-DEALS-RT)",
+   "Meta · Heat retargeting",
+   "$142 · 4 leads / 2 qualified · 2 calls · <b>Constantin A.'s Scope</b> ($142/Scope this week). Since launch: $735 → 25 leads / 6 q, 6 Strats / 3 q, <b>2 Scopes ($367/Scope)</b>."
+  ],
+  [
+   "coldgraveyard",
+   "LinkedIn · bg2 US",
+   "$1,034 · CTR 1.69% · 40 leads / 19 qualified ($54/q) · 4 calls / 4 qualified · <b>Berkeley B.'s Scope</b>. Last $5k: <b>8 Scopes strict, $572 per Scope-asked</b> (under $600)."
+  ]
+ ],
+ "losers": [
+  [
+   "NATIVE-HARD-TO-REACH-T1203",
+   "Meta · Heat test",
+   "$111 this week → <b>0 leads, 0 Strats, 0 Scopes</b>. Since launch: $267 → 1 lead / 1 q, 0 Strats, 0 Scopes. Past the $100–$200 stop-loss; recommend pause."
+  ],
+  [
+   "HARD-TO-REACH",
+   "Meta · Heat",
+   "$301 this week → 5 leads / 2 q, 1 Strat / 0 q (cancelled), 0 Scopes. Since launch: $953 → 15 leads / 5 q, 3 Strats / 2 q, 1 Scope (Wes P., $953/Scope). Watchlist toward $1,200."
+  ],
+  [
+   "2013SELLING",
+   "Meta · Heat",
+   "$216 this week → 3 leads / 2 q, 1 Strat / 0 q (cancelled), 0 Scopes. Since launch: $710 → 21 leads / 10 q, 4 Strats / 1 q, <b>0 Scopes</b>. Needs a Scope soon."
+  ]
+ ],
+ "fatigue": [
+  [
+   "g",
+   "bg2 US / coldgraveyard: frequency eased to 1.38",
+   "Spend eased to $1,034 ($1,083 prior). Frequency dropped 1.46 → 1.38, CTR ticked up 1.61% → 1.69%, CPC $5.78. Still carrying 89% of bg2 US spend — needs a fresh static to share the load."
+  ],
+  [
+   "g",
+   "bg2 EU / deadcold: frequency 1.45, cheap leads ($22/q)",
+   "Spend $670 ($743 prior). Frequency 1.45, CTR 1.43%, CPC $2.35, 65 leads / 31 qualified ($22/q), 8 Strats / 5 qualified ($134/qStrat). Last $5k is $934/ask on 5 asked / 4 Scopes — watch conversion to Scope."
+  ],
+  [
+   "a",
+   "Meta Heat RT: TRAILER-RT frequency 1.69",
+   "TRAILER-RT hit frequency 1.69 on $50 spend (1 unqualified Strat), while 100K-DEALS-RT stayed fresh at 1.25 and booked Constantin A.'s Scope on $39."
+  ]
+ ],
+ "content_best": [
+  "Jake's LinkedIn 10-K benchmark series dominated again: the top 3 posts drove 162,919 of 169,907 LinkedIn views (96%) and 422 of 512 engagements.",
+  "Jake's Instagram views jumped +50% WoW (17,496 → 26,206) on half the post count (35 vs 67), with top reels hitting 1.2%–2.1% ER.",
+  "Threads held steady at 246,372 views across 152 posts (+5% WoW), while X dropped 41% to 805 views on 79 posts."
+ ],
+ "content_points": [
+  "Total output: 348 posts (406 prior) across 9 active brand-platform profiles, 446,926 views (564,628 prior, -21%) and 789 engagements.",
+  "Organic report leads (first touch, GHL): Facebook organic 1 (1 qualified) and Instagram 1 (0 qualified) tied for #1; Direct 1. 0 organic Strats or Scopes tracked this week (1 No-source Strat / 1 qualified).",
+  "Strict organic rule respected: no paid boosts recommended (existing Jake IG boost left untouched per Dec 15 rule); Threads kept off 10:15 videos per Dec 14 rule."
+ ],
+ "recs": [
+  [
+   "Pause NATIVE-HARD-TO-REACH-T1203 on Meta Heat",
+   "Results: $111 this week → 0 leads, 0 Strats, 0 Scopes. Since launch: $267 → 1 lead / 1 qualified, 0 Strats, 0 Scopes. Past the $100–$200 stop-loss with no bookings."
+  ],
+  [
+   "Pause TRADESHOW-T1203 and NOTYOURFAULT on Meta Heat",
+   "TRADESHOW-T1203: $72 this week (0 leads) / $153 since launch → 1 lead / 1 q, 0 Strats, 0 Scopes. NOTYOURFAULT: $69 this week (0 leads) / $114 since launch → 1 lead / 0 q, 0 Strats, 0 Scopes. Both past $100 stop-loss with 0 leads this week."
+  ],
+  [
+   "Keep COLD-EMAIL-REPUTATION & RT funded; watchlist HARD-TO-REACH & 2013SELLING",
+   "COLD-EMAIL-REPUTATION ($1,089 since launch → 28 leads / 17 q, 8 Strats / 5 q, 3 Scopes = $363/Scope) and RT ($735 → 25 leads / 6 q, 6 Strats / 3 q, 2 Scopes = $367/Scope) are carrying Meta. Watchlist HARD-TO-REACH ($953, 1 Scope) toward $1,200 and 2013SELLING ($710, 4 Strats, 0 Scopes) for one more week."
+  ],
+  [
+   "Hold LinkedIn budgets at $260/day (bg2 US $160, bg2 EU $100)",
+   "MTD is $8,246 pacing $15.0k/mo inside $15k–$18k. coldgraveyard is $572/ask on last $5k (under $600); keep STATIC-team-not-tied-to-number-eu ($102 → 1 Strat, 1 Scope-asked) running in bg2 EU to gather sample size."
+  ],
+  [
+   "Next week's 80/20 test plan (Higgsfield images, show Jake before launch)",
+   "80%: duplicate COLD-EMAIL-REPUTATION on Meta Heat (same copy/headline, image swap only, Advantage+ off) with 2 fresh Higgsfield statics, plus 1 new static for coldgraveyard in bg2 US. 20%: test the 'Only 14 of 94 software companies make $100K profit/employee' 10-K visual on Meta Heat (duplicated test ad set, image swap only, Advantage+ off)."
+  ]
+ ],
+ "gaps": [
+  [
+   "a",
+   "Hero metric transition: Blueprint qualified leads vs Scopes",
+   "On Dec 16 Jake shifted the primary ads metric from Cost per Scope ($600 target) to Blueprint qualified leads (sales call included an offer ask; 10–15% of $5k Blueprint = $500–$750 target). This deck still reports Scopes asked/booked until Blueprint tagging is live across GHL/Fathom."
+  ],
+  [
+   "a",
+   "Qualified and Scope-asked are floors",
+   "Qualified = moved to Scope/Alignment or GHL tag 'booked call' (not low-level); tags land after the call. Scope-asked (nightly Fathom read) covers Strats held Dec 11–17: 3 booked, 1 asked, 2 with no Fathom recording."
+  ],
+  [
+   "a",
+   "GA4 booking tracking & Meta landing-page bounce",
+   "book_strategy_call (30d) logs 69 key-event users and 45 non-key-event users. Meta report-page opt-in is still 6.9% vs LinkedIn's 25.5% (464 Meta visitors → 32 leads vs 432 LinkedIn visitors → 110 leads)."
+  ],
+  [
+   "a",
+   "Unattributed LinkedIn & Meta bookers",
+   "Tim M. (LI Strat, no-show), Alan R. (LI Scope) and Peter R. (Meta Strat) carry a channel source in GHL without utm_content. 0 post-text-link leads this week (1 prior)."
+  ],
+  [
+   "b",
+   "Content tracking",
+   "No Skool data source. LinkedIn organic drove 169,907 impressions and 0 tracked report leads; post-level lead tracking does not exist yet."
+  ]
+ ],
+ "content2": {
+  "score_h": "348 posts, 447k views (-21%). LinkedIn 10-K benchmarks did 163k of it; IG jumped +50%.",
+  "score_sub": "Jake + Aletto, every platform Metricool reads, Fri Dec 11 – Thu Dec 17 ET vs prior week. 348 posts (406), 446,926 views (564,628), 789 engagements. Jake's LinkedIn: 169,907 impressions, 512 engagements on 49 posts. Threads: 246,372 views (+5%) for 38 engagements. Instagram: 26,206 views (+50%) on 35 posts (186 eng). X: 805 views on 79 posts.",
+  "leads_h": "Organic brought 2 report leads (Facebook organic 1, Instagram 1) and 0 tracked organic Strats.",
+  "leads_sub": "GHL first-touch report leads: Paid LinkedIn 110, Paid Meta 32, Facebook organic 1 (qualified), Instagram 1, Direct 1. First-touch Strats: Paid LinkedIn 12 (9 q, 1 Scope), Paid Meta 7 (3 q, 2 Scopes), No source 5 (3 q, 1 Scope). Jake's LinkedIn drove 169.9k impressions with 0 tracked report leads.",
+  "hot": {
+   "title": "\"None of the 40 biggest public software companies is top third on all 7 numbers I graded.\"",
+   "meta": "Jake · LinkedIn image post · Dec 15, 2026",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7539245814091546625",
+   "why": [
+    "Biggest post of the week on LinkedIn: 76,669 impressions, 128 likes, 5 comments (133 engagements, 0.17% ER).",
+    "Original 10-K scorecard across 95 public SaaS companies with named household tickers (Palantir 6/7, Microsoft 4/7, Salesforce 4/7, Unity 0/7) and a scannable visual table.",
+    "Founders immediately benchmark their own P&L trade-offs, driving dwell time and shares across B2B decision-makers."
+   ],
+   "runner": "Runner-up: <b>\"Only 14 of 94 public software companies make $100K of operating profit per employee.\"</b> — 45,767 impressions, 160 likes, 2 comments (162 eng, 0.35% ER). #3 (Top 50 US S&M budgets) added 40,483 views — the 3 posts drove 96% of Jake's LinkedIn reach."
+  },
+  "hooks": [
+   "\"None of the 40 biggest public software companies wins every metric — here are the 2 numbers that actually decide pipeline.\"",
+   "\"Only 14 of 94 public software companies make $100K of operating profit per employee. Most B2B teams are hiring SDRs into a broken funnel.\"",
+   "\"Salesforce spends $14.3B on sales & marketing and still has a 56-month sales payback. You don't need their budget — you need their math.\"",
+   "\"HubSpot spends 44% of revenue on sales & marketing. Apple spends 5%. The gap isn't talent, it's inbound demand.\"",
+   "\"We graded 95 public B2B software companies on 7 numbers. Almost nobody has a product problem — they have a distribution math problem.\""
+  ],
+  "super": [
+   "\"I read 95 public software 10-Ks so you don't have to: the exact 3 metrics that separate $300K/employee profit machines from teams burning 44% of revenue on outbound.\"",
+   "\"Why Dropbox makes $326K operating profit per employee with 2,113 people while Salesforce makes $99,971 with 83,334 — and what it means for your B2B sales team in 2027.\"",
+   "\"The 2027 B2B Sales & Marketing Budget Reality Check: 50 public companies spent $271B, and the ones with the highest payback all built inbound systems first.\""
+  ],
+  "tests": [
+   [
+    "Turn the top two 10-K LinkedIn posts into 30–45s Instagram Reels",
+    "#1 (76.7k views) and #2 (45.8k views, 0.35% ER) proved the topic; Jake's Instagram views jumped +50% WoW (17.5k → 26.2k) with top reels hitting 1.2%–2.1% ER and Instagram tied for #1 organic report lead."
+   ],
+   [
+    "Pin a UTM-tagged /saasreport CTA in the first comment of every 10-K LinkedIn post",
+    "169,907 LinkedIn impressions produced 0 tracked report leads this week. Adding utm_source=linkedin_organic in comment #1 closes the attribution gap."
+   ],
+   [
+    "Double down on the named-company surprise opener 2x/week on LinkedIn",
+    "Dropbox beating Palantir ($326K vs $319K/emp) and Salesforce missing $100K by $29 drove 96% of all LinkedIn reach (162,919 of 169,907 views)."
+   ],
+   [
+    "Repurpose top 3 benchmark takeaways into 1-line Threads posts + reply links",
+    "Threads delivered 246,372 views (+5% WoW) across 152 posts. Keep Threads off the 10:15 cross-network videos (Dec 14 rule) and stick to text-native one-liners."
+   ]
+  ]
+ },
+ "text": {
+  "title_meta": "Meta = Heat account actuals; the old locked account is left out entirely. Brand spend left out.",
+  "title_src": "Sources: LinkedIn Ads (account 513100372) and Meta Heat (act_1679934240262053) via Ryze, GA4 (540656492), GHL contacts, tags and calendars (source of truth), Fathom Scope-asked (nightly), Metricool + Zernio (content). Read-only pull, Fri Dec 18. Prospects shown as first name + last initial.",
+  "title_notes": [
+   "Same week window as every Friday pack: Friday Dec 11 to Thursday Dec 17, Eastern time.",
+   "Calls come straight from the GHL calendars; MTD Dec 1–17 is $8,246 pacing $15.0k/mo."
+  ],
+  "week_notes": [
+   "Meta Heat recovered strongly: 2 Scopes on $1,448 ($724/Scope), led by COLD-EMAIL-REPUTATION and RT.",
+   "LinkedIn weekly Scopes dipped from 3 to 2, though coldgraveyard's last-$5k is $572/ask (under $600)."
+  ],
+  "spend_h": "$3,444 spent, down 6%. LinkedIn -4%, Meta Heat -10%.",
+  "spend_sub": "LinkedIn actual $1,996 (-4%), incl. $120 retargeting (rt-vsl paused Dec 16). Meta Heat actual $1,448 (-10%). Month to date (Dec 1–17): $8,246 lead-gen, pacing $15.0k for December, right inside Jake's $15k–$18k range. Brand not counted: BTD $118, IG boosts $258.",
+  "bud_lbl": "LinkedIn daily budgets now (read Fri Dec 18)",
+  "bud_labels": {
+   "fr-winners-bg2-ss-sd-es": "bg2 US",
+   "fr-winners-bg2-ss-sd-es-eu": "bg2 EU"
+  },
+  "spend_src": "LinkedIn: campaign report, account 513100372; budgets re-read live Fri Dec 18 (read-only). rt-vsl paused Dec 16. Meta Heat: Ryze meta_ads campaign + ad totals, lead-gen only.",
+  "spend_notes": [
+   "Active LinkedIn budget is $260/day: bg2 US $160 + bg2 EU $100 (rt-vsl paused Dec 16).",
+   "MTD Dec 1–17 is $8,246 ($485/day) → $15,037/mo, right at the bottom of Jake's $15k–$18k band."
+  ],
+  "funnel_h": "Report-page visitors -11%, leads -23%, but VSL → book held at 5.8% (above 2–5% bar)",
+  "funnel_books_src": "GHL Strategy, SDR, Extended and Bot calendars (ET)",
+  "funnel_notes": [
+   "Lead → book rate rose 13.2% → 16.6% (24 Strategy calls on 145 report leads).",
+   "Meta report-page opt-in remains the biggest leak: 6.9% vs LinkedIn's 25.5%."
+  ],
+  "vsl_d30_lbl": "30d (Nov 18–Dec 17)",
+  "vsl_h": "242 VSL visitors (281 last week), 14 self-booked calls = 5.8% VSL → book (beating the 2–5% bar)",
+  "vsl_sub": "VSL unique users dipped 14% WoW (281 → 242; 1,084 over 30 days), but conversion stayed strong at 5.8% (5.7% prior, 5.7% 30d). Meta ads led at 8.7% (6 / 69) and LinkedIn ads hit 5.8% (7 / 121).",
+  "vsl_read": "Every paid channel is clearing Jake's 2–5% VSL→book benchmark; the bottleneck is getting more Meta report-page visitors to opt in and reach the VSL (14.9% vs LinkedIn's 28.0%).",
+  "vsl_note3": "Mobile was 60% of VSL visitors (144 mobile, 97 desktop, 1 tablet); avg engagement 45s.",
+  "vsl_books_src": "Self-booked Strats (GHL booking_widget) ÷ GA4 VSL unique users",
+  "books_h": "24 Strategy calls (15 qualified) and 4 Scopes — split 2 LinkedIn, 2 Meta Heat",
+  "books_sub_tail": "Meta Heat jumped from 5 to 9 Strategy calls and 1 to 2 Scopes; LinkedIn held 11 qualified calls.",
+  "books_src": "GHL Strategy, SDR, Extended, Bot and Scope calendars by booking date (ET). Source from GHL contact (paid touch wins).",
+  "books_notes": [
+   "Meta Scopes: Constantin A. (100K-DEALS-RT) and David G. (COLD-EMAIL-REPUTATION-AD).",
+   "LinkedIn Scopes: Berkeley B. (coldgraveyard) and Alan R. (LinkedIn, unattributed ad)."
+  ],
+  "cost_h": "$861 per Scope overall ($724 Meta Heat, $998 LinkedIn) vs $600 target",
+  "cost_sub_tail": "14-day rolling: LinkedIn $813/Scope (5 Scopes on $4,065), Meta Heat $1,018/Scope (3 Scopes on $3,053).",
+  "cost_src": "Lead-gen actuals ÷ GHL leads, qualified calls and Scopes; Fathom nightly Scope-asked.",
+  "cost_notes": [
+   "Qualified call cost: LinkedIn $181 ($172 prior), Meta Heat $483 ($401 prior).",
+   "Note: Jake shifted the hero metric to Blueprint qualified leads on Dec 16 ($500–$750 target at 10–15% of $5k)."
+  ],
+  "l5_end": "Thu Dec 17",
+  "l5_h": "Last $5k per LinkedIn campaign: bg2 US $633/ask, bg2 EU $843 strict ($722 any)",
+  "l5_sub_tail": "coldgraveyard alone is $572 per Scope-asked (8 Scopes on $4,577) — under the $600 target.",
+  "l5_src": "LinkedIn daily + creative spend (account 513100372) + merged GHL/Hyros Strat & Scope calls + Fathom Scope-asked.",
+  "l5_notes": [
+   "bg2 US (Nov 9–Dec 17, $5,064): 8 asked / 8 Scopes = $633/ask (both strict and any-Strat).",
+   "bg2 EU (Oct 28–Dec 17, $5,056): 6 asked / 4 Scopes strict ($843/ask), 7 asked / 5 Scopes any ($722/ask)."
+  ],
+  "l5ad_h": "Last $5k by LinkedIn creative: coldgraveyard ($572/ask) carries bg2 US; deadcold ($934/ask) carries bg2 EU",
+  "l5ad_sub": "STATIC-team-not-tied-to-number-eu booked 1 Strat and 1 Scope-asked on $102 spend — worth watching.",
+  "l5ad_src": "LinkedIn creative spend in each campaign's last-$5k window + GHL/Hyros calls + Fathom Scope-asked.",
+  "l5ad_notes": [
+   "No active LinkedIn creative is over $1,200 with 0 Scopes in the current last-$5k windows."
+  ],
+  "l5ad_cols": 4,
+  "l5ad_trunc": 28,
+  "l5ad_tstyle": "font-size:12px",
+  "cr_h": "Winners & losers: COLD-EMAIL-REPUTATION and RT carried Meta; 3 Meta tests hit stop-loss",
+  "cr_sub": "Every pause recommendation shows full GHL results first (spend, leads, qualified, Strats, Scopes) and waits on Jake's go.",
+  "cr_src": "Meta Heat (act_1679934240262053) + LinkedIn (513100372) via Ryze; GHL contacts & calendars.",
+  "cr_notes": [
+   "Top 3: COLD-EMAIL-REPUTATION ($363/Scope since launch), RT ($367/Scope), coldgraveyard ($572/ask last $5k).",
+   "Bottom 3: NATIVE-HARD-TO-REACH-T1203 ($267, 0 Strats), HARD-TO-REACH ($953, 1 Scope), 2013SELLING ($710, 0 Scopes)."
+  ],
+  "fat_h": "Fatigue & frequency: LinkedIn cooled off (1.38–1.45); TRAILER-RT at 1.69 on Meta",
+  "fat_sub": "Neither LinkedIn campaign is showing acute fatigue after spend eased 4%, but coldgraveyard still needs a second static.",
+  "fat_src": "LinkedIn creative report & Meta Heat ad insights (Dec 11–17).",
+  "sb_src": "Metricool raw post exports pulled Fri Dec 18 (lifetime-to-date per post) + Zernio daily cross-check.",
+  "sb_notes": [
+   "LinkedIn 10-K benchmark posts drove 96% of Jake's LinkedIn impressions.",
+   "Instagram views rose +50% WoW on half the posts."
+  ],
+  "org_notes": [
+   "Facebook organic and Instagram tied at 1 report lead each; 0 tracked organic Strats.",
+   "LinkedIn organic still has 0 tracked report leads despite 169.9k impressions — needs UTM comment CTAs."
+  ],
+  "hot_h": "#1 post, 5 hooks, 3 super hooks, 4 tests",
+  "hot_sub": "Built from the 10-K 7-metric scorecard winner (76.7k LI views), the profit-per-employee runner-up (45.8k views, 0.35% ER), and Instagram's +50% WoW breakout.",
+  "hot_src": "Hot post = #1 by impressions on Jake's LinkedIn (Metricool Dec 18). Brief sent to Quill · Copywriter.",
+  "recs_h": "Five moves, all waiting on Jake's go",
+  "recs_sub": "Nothing below has been changed by this pack. Every pause recommendation includes full GHL results first.",
+  "recs_src": "Recommendations only; nothing was changed. Meta Heat & LinkedIn via Ryze; calls/leads from GHL; Scope-asked from Fathom.",
+  "recs_notes": [
+   "Ask Jake for a yes/no on pausing NATIVE-HARD-TO-REACH-T1203, TRADESHOW-T1203, and NOTYOURFAULT, and on the 80/20 creative test plan."
+  ],
+  "method_books": "Calls: GHL Strategy, SDR, Extended and Bot calendar bookings by booking date (ET); Scopes: GHL Scope calendar. Source: the GHL contact (a paid UTM or click on any visit wins; untagged LinkedIn referrer = LinkedIn ad). Qualified: moved to Scope/Alignment or GHL tag 'booked call' (not low-level). Old Meta account excluded.",
+  "gaps_notes": [
+   "Biggest unlock: fix Meta's 6.9% report-page opt-in rate and add Blueprint offer-asked tracking alongside Scopes."
+  ],
+  "org_tbl_lbl": "Strategy calls · qualified · Scopes by organic source (GHL)",
+  "org_hint_tail": "GHL sources are per channel or ad, not per organic post, so no single post can be credited with a lead yet.",
+  "org_src": "Leads: GHL contacts created in the week (free-report tag/URL or '5 Ways' source), first-touch referrer / in-app browser. Calls: GHL calendars, first and last touch from GHL contact; qualified = GHL tag. Prospects shown as first name + last initial."
+ }
+}

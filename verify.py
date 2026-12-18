@@ -45,6 +45,10 @@ WEEK = {
    ('deadcold $/asked', '$906'), ('coldgraveyard spend', '$617'), ('deadcold spend', '$480'), ('COLD-EMAIL-REPUTATION spend', '$142'),
    ('VSL visitors', '260 VSL visitors (292)'), ('booking event', '32 events / 17 users'), ('LI $/qualified call', '$113 per qualified call ($208)'),
    ('Scopes', '9 Scopes'), ('hot post views', '1,003 views')],
+ '2026-12-18': [('LinkedIn budgets now', '$260/day'), ('Heat actual', '$1,448'),
+   ('bg2 US $/asked', '$633'), ('bg2 EU strict $/asked', '$843'), ('bg2 EU any $/asked', '$722'),
+   ('coldgraveyard $/asked', '$572'), ('deadcold $/asked', '$934'),
+   ('MTD Dec 1-17', '$8,246'), ('VSL visitors', '242 VSL visitors'), ('VSL book rate', '5.8%')],
  '2026-12-11': [('LinkedIn budgets now', '$280/day'), ('Heat actual', '$1,605'), ('MTD lead-gen', '$4,802'), ('Dec pace', '~$15.8k'),
    ('bg2 US strict $/asked', '$715'), ('bg2 EU strict $/asked', '$722'), ('coldgraveyard $/asked', '$622'), ('deadcold $/asked', '$668'),
    ('coldgraveyard spend', '$1,083'), ('deadcold spend', '$743'), ('COLD-EMAIL-REPUTATION spend', '$341'), ('HARD-TO-REACH spend', '$298'),
@@ -152,6 +156,10 @@ L5PAT = {'2026-11-13': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5002 Strats 31 
                 (r'coldgraveyard 1304484614\s+\$3524\.68 \| LT S20 A6 Sc6 \$587/ask', '$587'), (r'deadcold 1534286044\s+\$4532\.39 \| LT S37 A5 Sc5 \$906/ask', '$906')],
  '2026-12-04': [(r'bg2 US \(ss-sd-es\) 732802984 spend \$5056 Strats 30 asked 9 scopes 9 \$/asked \$562', '$562'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 spend \$5053 Strats 42 asked 6 scopes 6 \$/asked \$842', '$842'),
                 (r'coldgraveyard 1304484614\s+\$3765\.51 \| LT S19 A7 Sc7 \$538/ask', '$538'), (r'deadcold 1534286044\s+\$4529\.62 \| LT S37 A5 Sc5 \$906/ask', '$906')],
+ '2026-12-18': [(r'bg2 US \(ss-sd-es\) 732802984 window 2026-11-09 -> 2026-12-17 spend \$5063\.56\n  lt   Strats 29 asked 8 scopes 8  \$/asked \$633', '$633'),
+                (r'bg2 EU \(ss-sd-es-eu\) 887084114 window 2026-10-28 -> 2026-12-17 spend \$5056\.14\n  lt   Strats 36 asked 6 scopes 4  \$/asked \$843', '$843'),
+                (r'coldgraveyard 1304484614\s+\$4577\.10 \| LT S28 A8 Sc8 \$572/ask', '$572'),
+                (r'deadcold 1534286044\s+\$4668\.95 \| LT S35 A5 Sc4 \$934/ask', '$934')],
  '2026-12-11': [(r'bg2 US \(ss-sd-es\) 732802984 window 2026-10-31 -> 2026-12-10 spend \$5006\.25\n  lt   Strats 29 asked 7 scopes 7  \$/asked \$715', '$715'), (r'bg2 EU \(ss-sd-es-eu\) 887084114 window 2026-10-19 -> 2026-12-10 spend \$5051\.40\n  lt   Strats 39 asked 7 scopes 6  \$/asked \$722', '$722'),
                 (r'coldgraveyard 1304484614\s+\$4355\.47 \| LT S26 A7 Sc7 \$622/ask', '$622'), (r'deadcold 1534286044\s+\$4674\.20 \| LT S39 A7 Sc6 \$668/ask', '$668')]}
 for pat, want in L5PAT.get(a.date, []):
