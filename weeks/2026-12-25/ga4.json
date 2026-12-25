@@ -1,0 +1,4409 @@
+{
+ "source": "GA4 via Ryze google_analytics, property 540656492 \"Aletto \u2014 aletto\", timezone America/New_York (ET)",
+ "window": {
+  "this": "Fri 2026-12-18 \u2013 Thu 2026-12-24 ET",
+  "prior": "Fri 2026-12-11 \u2013 Thu 2026-12-17 ET"
+ },
+ "pages": {
+  "/saasreport": {
+   "d30": {
+    "users": 3828,
+    "new": 3645,
+    "sessions": 4180,
+    "views": 4753,
+    "eng_s": 77676,
+    "eng_per_user_s": 20.0,
+    "engaged_sessions": 1548,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 969,
+    "new": 899,
+    "sessions": 1031,
+    "views": 1170,
+    "eng_s": 16483,
+    "eng_per_user_s": 17.0,
+    "engaged_sessions": 369,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 824,
+    "new": 780,
+    "sessions": 878,
+    "views": 940,
+    "eng_s": 21513,
+    "eng_per_user_s": 26.0,
+    "engaged_sessions": 333,
+    "key_events": 0.0
+   }
+  },
+  "/freetraining-1-7481": {
+   "d30": {
+    "users": 1009,
+    "new": 216,
+    "sessions": 1175,
+    "views": 1243,
+    "eng_s": 65118,
+    "eng_per_user_s": 65.0,
+    "engaged_sessions": 739,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 243,
+    "new": 52,
+    "sessions": 270,
+    "views": 303,
+    "eng_s": 10821,
+    "eng_per_user_s": 45.0,
+    "engaged_sessions": 158,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 208,
+    "new": 17,
+    "sessions": 233,
+    "views": 249,
+    "eng_s": 18505,
+    "eng_per_user_s": 89.0,
+    "engaged_sessions": 171,
+    "key_events": 0.0
+   }
+  },
+  "/freetraining-booking-6842": {
+   "d30": {
+    "users": 205,
+    "new": 201,
+    "sessions": 211,
+    "views": 251,
+    "eng_s": 3840,
+    "eng_per_user_s": 19.0,
+    "engaged_sessions": 77,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 53,
+    "new": 59,
+    "sessions": 54,
+    "views": 66,
+    "eng_s": 155,
+    "eng_per_user_s": 3.0,
+    "engaged_sessions": 15,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 38,
+    "new": 36,
+    "sessions": 38,
+    "views": 43,
+    "eng_s": 813,
+    "eng_per_user_s": 21.0,
+    "engaged_sessions": 13,
+    "key_events": 0.0
+   }
+  },
+  "/": {
+   "d30": {
+    "users": 188,
+    "new": 179,
+    "sessions": 201,
+    "views": 252,
+    "eng_s": 1497,
+    "eng_per_user_s": 8.0,
+    "engaged_sessions": 57,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 38,
+    "new": 35,
+    "sessions": 39,
+    "views": 51,
+    "eng_s": 389,
+    "eng_per_user_s": 10.0,
+    "engaged_sessions": 12,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 35,
+    "new": 35,
+    "sessions": 35,
+    "views": 46,
+    "eng_s": 134,
+    "eng_per_user_s": 4.0,
+    "engaged_sessions": 13,
+    "key_events": 0.0
+   }
+  },
+  "/ai-growth-funnel": {
+   "d30": {
+    "users": 175,
+    "new": 129,
+    "sessions": 214,
+    "views": 223,
+    "eng_s": 5144,
+    "eng_per_user_s": 29.0,
+    "engaged_sessions": 95,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 37,
+    "new": 31,
+    "sessions": 49,
+    "views": 47,
+    "eng_s": 1172,
+    "eng_per_user_s": 32.0,
+    "engaged_sessions": 14,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 37,
+    "new": 26,
+    "sessions": 44,
+    "views": 45,
+    "eng_s": 1082,
+    "eng_per_user_s": 29.0,
+    "engaged_sessions": 26,
+    "key_events": 0.0
+   }
+  },
+  "/training-free": {
+   "d30": {
+    "users": 87,
+    "new": 41,
+    "sessions": 123,
+    "views": 173,
+    "eng_s": 3196,
+    "eng_per_user_s": 37.0,
+    "engaged_sessions": 70,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 33,
+    "new": 20,
+    "sessions": 40,
+    "views": 59,
+    "eng_s": 1610,
+    "eng_per_user_s": 49.0,
+    "engaged_sessions": 24,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 12,
+    "new": 7,
+    "sessions": 14,
+    "views": 16,
+    "eng_s": 572,
+    "eng_per_user_s": 48.0,
+    "engaged_sessions": 10,
+    "key_events": 0.0
+   }
+  },
+  "/freetraining-1-6114": {
+   "d30": {
+    "users": 40,
+    "new": 22,
+    "sessions": 50,
+    "views": 51,
+    "eng_s": 908,
+    "eng_per_user_s": 23.0,
+    "engaged_sessions": 24,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 10,
+    "new": 4,
+    "sessions": 11,
+    "views": 12,
+    "eng_s": 92,
+    "eng_per_user_s": 9.0,
+    "engaged_sessions": 9,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 3,
+    "new": 1,
+    "sessions": 4,
+    "views": 4,
+    "eng_s": 288,
+    "eng_per_user_s": 96.0,
+    "engaged_sessions": 2,
+    "key_events": 0.0
+   }
+  },
+  "/free-api": {
+   "d30": {
+    "users": 20,
+    "new": 16,
+    "sessions": 21,
+    "views": 22,
+    "eng_s": 24,
+    "eng_per_user_s": 1.0,
+    "engaged_sessions": 4,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 4,
+    "new": 3,
+    "sessions": 5,
+    "views": 4,
+    "eng_s": 0,
+    "eng_per_user_s": 0.0,
+    "engaged_sessions": 1,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "views": 1,
+    "eng_s": 0,
+    "eng_per_user_s": 0.0,
+    "engaged_sessions": 0,
+    "key_events": 0.0
+   }
+  },
+  "/confirmed": {
+   "d30": {
+    "users": 5,
+    "new": 2,
+    "sessions": 8,
+    "views": 6,
+    "eng_s": 296,
+    "eng_per_user_s": 59.0,
+    "engaged_sessions": 3,
+    "key_events": 0.0
+   },
+   "prior": {
+    "users": 1,
+    "new": 0,
+    "sessions": 2,
+    "views": 2,
+    "eng_s": 119,
+    "eng_per_user_s": 119.0,
+    "engaged_sessions": 0,
+    "key_events": 0.0
+   },
+   "this": {
+    "users": 0,
+    "new": 0,
+    "sessions": 0,
+    "views": 0,
+    "eng_s": 0,
+    "eng_per_user_s": null,
+    "engaged_sessions": 0,
+    "key_events": 0.0
+   }
+  }
+ },
+ "books_basis": "self-booked Strats (GHL calendar widget)",
+ "posttext_moved_users": {
+  "/freetraining-1-7481": {
+   "d30": 2
+  }
+ },
+ "source_detail": {
+  "/saasreport|d30": [
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1006,
+    "new": 970,
+    "sessions": 1068,
+    "eng_s": 30630
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 744,
+    "new": 740,
+    "sessions": 806,
+    "eng_s": 24771
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLD-EMAIL-REPUTATION",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 435,
+    "new": 398,
+    "sessions": 447,
+    "eng_s": 2362
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 249,
+    "new": 245,
+    "sessions": 255,
+    "eng_s": 3671
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 239,
+    "new": 223,
+    "sessions": 251,
+    "eng_s": 2068
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "HARD-TO-REACH",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 222,
+    "new": 193,
+    "sessions": 229,
+    "eng_s": 1810
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 211,
+    "new": 153,
+    "sessions": 220,
+    "eng_s": 5734
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "2013SELLING",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 182,
+    "new": 173,
+    "sessions": 186,
+    "eng_s": 1959
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NATIVE-HARD-TO-REACH-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 83,
+    "new": 77,
+    "sessions": 84,
+    "eng_s": 118
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLDISDEAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 64,
+    "new": 58,
+    "sessions": 65,
+    "eng_s": 407
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "GOOGLESPAM",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 60,
+    "new": 55,
+    "sessions": 60,
+    "eng_s": 561
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "B2BSALESCHANGED-AD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 54,
+    "new": 51,
+    "sessions": 55,
+    "eng_s": 735
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "TRADESHOW-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 48,
+    "new": 43,
+    "sessions": 48,
+    "eng_s": 127
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NOTYOURFAULT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 44,
+    "new": 34,
+    "sessions": 45,
+    "eng_s": 221
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT+-+Copy",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 40,
+    "new": 43,
+    "sessions": 40,
+    "eng_s": 35
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "T1205-META-US-33CENTS-IMG-v1",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 31,
+    "new": 29,
+    "sessions": 32,
+    "eng_s": 65
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "20YEARSINSALES",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 29,
+    "new": 25,
+    "sessions": 34,
+    "eng_s": 239
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 26,
+    "new": 22,
+    "sessions": 27,
+    "eng_s": 69
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "DRYPIPE",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 16,
+    "new": 16,
+    "sessions": 17,
+    "eng_s": 213
+   },
+   {
+    "source": "linkedin.com",
+    "medium": "referral",
+    "campaign": "unattributed (post-text link)",
+    "bucket": "li_ads",
+    "posttext": true,
+    "users": 14,
+    "new": 4,
+    "sessions": 36,
+    "eng_s": 150
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "VENDORS5-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 8,
+    "new": 8,
+    "sessions": 8,
+    "eng_s": 50
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "PROBLEMCOMPANY",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 7,
+    "new": 7,
+    "sessions": 7,
+    "eng_s": 7
+   },
+   {
+    "source": "rian",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 7,
+    "new": 7,
+    "sessions": 7,
+    "eng_s": 97
+   },
+   {
+    "source": "Site",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 4,
+    "sessions": 6,
+    "eng_s": 7
+   },
+   {
+    "source": "fb_ad",
+    "medium": "VRM/LRM-FR-WINNERS",
+    "campaign": "VRM/LRM-FR-WINNERS",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 5,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_organic",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 5,
+    "eng_s": 211
+   },
+   {
+    "source": "google",
+    "medium": "organic",
+    "campaign": "(organic)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 0,
+    "sessions": 7,
+    "eng_s": 50
+   },
+   {
+    "source": "linkedin",
+    "medium": "comment",
+    "campaign": "comment",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 6,
+    "eng_s": 26
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "static-test-US",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 8,
+    "sessions": 5,
+    "eng_s": 195
+   },
+   {
+    "source": "facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 1,
+    "sessions": 10,
+    "eng_s": 446
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "CLOSE90-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "T1202-NATIVE-CLOSE90",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 4,
+    "new": 5,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "T1202-NATIVE-TRADESHOW",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "T1202-NATIVE-VENDORS5",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 4,
+    "new": 3,
+    "sessions": 8,
+    "eng_s": 0
+   },
+   {
+    "source": "ig",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 2,
+    "sessions": 3,
+    "eng_s": 40
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es-eu",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 0,
+    "sessions": 31,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "FR-ORG-T2",
+    "campaign": "FR-ORG-T2",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "FR-WINNERS",
+    "campaign": "FR-WINNERS",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "WINNERS EB LA - FR - [CR]",
+    "campaign": "WINNERS EB LA - FR - [CR]",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg1-hc-rm-ml-eu",
+    "campaign": "fr-winners-bg1-hc-rm-ml-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 1,
+    "sessions": 6,
+    "eng_s": 13
+   },
+   {
+    "source": "linkedin",
+    "medium": "organic_comment",
+    "campaign": "organic_comment",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 9
+   },
+   {
+    "source": "medium",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 2
+   },
+   {
+    "source": "x_ad",
+    "medium": "paid_social",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "Calculator",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 3
+   },
+   {
+    "source": "aletto-site",
+    "medium": "seo-page",
+    "campaign": "seo-page",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 26
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "EB-CT-HQL-W2-04/09/25",
+    "campaign": "EB-CT-HQL-W2-04/09/25",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winners-APLUS-FR-HQL-2-HC1",
+    "campaign": "Winners-APLUS-FR-HQL-2-HC1",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 5,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winners-APLUS-FR-HQL-2-HC1-TESTS2",
+    "campaign": "Winners-APLUS-FR-HQL-2-HC1-TESTS2",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winning Creatives EB LA - FR - HQL",
+    "campaign": "Winning Creatives EB LA - FR - HQL",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winning Creatives EB LA - FR - HQL",
+    "campaign": "Winning Creatives EB LA - FR - HQL",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "ATTR-TEST2-ADSET",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 32
+   },
+   {
+    "source": "fb_organic",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fr",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 17
+   },
+   {
+    "source": "fr",
+    "medium": "organic",
+    "campaign": "(organic)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 18
+   },
+   {
+    "source": "l.facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 476
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg1-hc-rm-ml",
+    "campaign": "fr-winners-bg1-hc-rm-ml",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg1-hc-rm-ml",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "site",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 4
+   },
+   {
+    "source": "sms",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 2
+   },
+   {
+    "source": "threads",
+    "medium": "social",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "x",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 8,
+    "eng_s": 0
+   },
+   {
+    "source": "yt",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 0
+   }
+  ],
+  "/freetraining-1-7481|d30": [
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 252,
+    "new": 9,
+    "sessions": 304,
+    "eng_s": 16449
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 235,
+    "new": 3,
+    "sessions": 282,
+    "eng_s": 21273
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 173,
+    "new": 4,
+    "sessions": 176,
+    "eng_s": 10986
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 88,
+    "new": 62,
+    "sessions": 95,
+    "eng_s": 1930
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 81,
+    "new": 54,
+    "sessions": 92,
+    "eng_s": 5332
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLD-EMAIL-REPUTATION",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 43,
+    "new": 14,
+    "sessions": 48,
+    "eng_s": 1783
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "HARD-TO-REACH",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 25,
+    "new": 1,
+    "sessions": 27,
+    "eng_s": 931
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "2013SELLING",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 23,
+    "new": 1,
+    "sessions": 25,
+    "eng_s": 1666
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT+-+Copy",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 18,
+    "new": 19,
+    "sessions": 18,
+    "eng_s": 7
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 12,
+    "new": 8,
+    "sessions": 12,
+    "eng_s": 80
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "rt-vsl",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 10,
+    "new": 9,
+    "sessions": 11,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLDISDEAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 9,
+    "new": 2,
+    "sessions": 9,
+    "eng_s": 133
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "B2BSALESCHANGED-AD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 7,
+    "new": 0,
+    "sessions": 7,
+    "eng_s": 1390
+   },
+   {
+    "source": "linkedin.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "li_org",
+    "posttext": false,
+    "users": 5,
+    "new": 0,
+    "sessions": 8,
+    "eng_s": 222
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 5,
+    "sessions": 4,
+    "eng_s": 34
+   },
+   {
+    "source": "facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 0,
+    "sessions": 8,
+    "eng_s": 443
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "20YEARSINSALES",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 122
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "GOOGLESPAM",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 196
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NOTYOURFAULT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 158
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 2,
+    "sessions": 3,
+    "eng_s": 223
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es-eu",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 1,
+    "sessions": 3,
+    "eng_s": 8
+   },
+   {
+    "source": "m.facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 4,
+    "sessions": 3,
+    "eng_s": 1
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "VRM/LRM-FR-WINNERS",
+    "campaign": "VRM/LRM-FR-WINNERS",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "google",
+    "medium": "organic",
+    "campaign": "(organic)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 46
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 1,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin.com/lnkd.in (landed on /saasreport)",
+    "medium": "referral",
+    "campaign": "unattributed (post-text link)",
+    "bucket": "li_ads",
+    "posttext": true,
+    "users": 2,
+    "new": null,
+    "sessions": null,
+    "eng_s": null,
+    "moved_from": "li_org"
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 56
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 2,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 914
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 12
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 13
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 3
+   },
+   {
+    "source": "fb_ad",
+    "medium": "BF/MF Viewers RM (90 days) - [HQL]",
+    "campaign": "BF/MF Viewers RM (90 days) - [HQL]",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winners-APLUS-FR-HQL-2-HC1",
+    "campaign": "Winners-APLUS-FR-HQL-2-HC1",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winning Creatives EB LA - FR - HQL",
+    "campaign": "Winning Creatives EB LA - FR - HQL",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winning Creatives EB LA - FR - HQL",
+    "campaign": "Winning Creatives EB LA - FR - HQL",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "DRYPIPE",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "TRADESHOW-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "VENDORS5-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 634
+   },
+   {
+    "source": "fb_organic",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fr",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "ig",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 64
+   },
+   {
+    "source": "l.facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg1-hc-rm-ml",
+    "campaign": "fr-winners-bg1-hc-rm-ml",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "x_ad",
+    "medium": "paid_social",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   }
+  ],
+  "/saasreport|prior": [
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 241,
+    "new": 231,
+    "sessions": 260,
+    "eng_s": 7625
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 179,
+    "new": 171,
+    "sessions": 197,
+    "eng_s": 5400
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLD-EMAIL-REPUTATION",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 149,
+    "new": 138,
+    "sessions": 151,
+    "eng_s": 791
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "HARD-TO-REACH",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 73,
+    "new": 63,
+    "sessions": 75,
+    "eng_s": 439
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "2013SELLING",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 59,
+    "new": 57,
+    "sessions": 59,
+    "eng_s": 272
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NATIVE-HARD-TO-REACH-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 53,
+    "new": 50,
+    "sessions": 53,
+    "eng_s": 0
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 51,
+    "new": 52,
+    "sessions": 52,
+    "eng_s": 253
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 27,
+    "new": 24,
+    "sessions": 27,
+    "eng_s": 234
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "GOOGLESPAM",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 24,
+    "new": 24,
+    "sessions": 24,
+    "eng_s": 256
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLDISDEAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 23,
+    "new": 20,
+    "sessions": 23,
+    "eng_s": 202
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NOTYOURFAULT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 21,
+    "new": 16,
+    "sessions": 22,
+    "eng_s": 52
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "TRADESHOW-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 18,
+    "new": 16,
+    "sessions": 18,
+    "eng_s": 20
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "B2BSALESCHANGED-AD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 16,
+    "new": 15,
+    "sessions": 16,
+    "eng_s": 422
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 11,
+    "new": 8,
+    "sessions": 11,
+    "eng_s": 33
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 10,
+    "new": 0,
+    "sessions": 10,
+    "eng_s": 277
+   },
+   {
+    "source": "linkedin.com",
+    "medium": "referral",
+    "campaign": "unattributed (post-text link)",
+    "bucket": "li_ads",
+    "posttext": true,
+    "users": 4,
+    "new": 0,
+    "sessions": 8,
+    "eng_s": 0
+   },
+   {
+    "source": "facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 1,
+    "sessions": 2,
+    "eng_s": 68
+   },
+   {
+    "source": "ig",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es-eu",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 0,
+    "sessions": 6,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "organic_comment",
+    "campaign": "organic_comment",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 9
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "static-test-US",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 3,
+    "sessions": 2,
+    "eng_s": 26
+   },
+   {
+    "source": "rian",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 26
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winners-APLUS-FR-HQL-2-HC1",
+    "campaign": "Winners-APLUS-FR-HQL-2-HC1",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winners-APLUS-FR-HQL-2-HC1-TESTS2",
+    "campaign": "Winners-APLUS-FR-HQL-2-HC1-TESTS2",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_organic",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 60
+   },
+   {
+    "source": "fr",
+    "medium": "organic",
+    "campaign": "(organic)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 18
+   },
+   {
+    "source": "linkedin",
+    "medium": "comment",
+    "campaign": "comment",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg1-hc-rm-ml",
+    "campaign": "fr-winners-bg1-hc-rm-ml",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg1-hc-rm-ml-eu",
+    "campaign": "fr-winners-bg1-hc-rm-ml-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 0
+   }
+  ],
+  "/saasreport|this": [
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 213,
+    "new": 203,
+    "sessions": 224,
+    "eng_s": 8058
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 176,
+    "new": 153,
+    "sessions": 184,
+    "eng_s": 4842
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 174,
+    "new": 169,
+    "sessions": 187,
+    "eng_s": 5847
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLD-EMAIL-REPUTATION",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 86,
+    "new": 80,
+    "sessions": 87,
+    "eng_s": 599
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 44,
+    "new": 42,
+    "sessions": 44,
+    "eng_s": 388
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "2013SELLING",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 37,
+    "new": 35,
+    "sessions": 38,
+    "eng_s": 279
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "HARD-TO-REACH",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 30,
+    "new": 27,
+    "sessions": 30,
+    "eng_s": 311
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "B2BSALESCHANGED-AD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 21,
+    "new": 20,
+    "sessions": 21,
+    "eng_s": 253
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 18,
+    "new": 18,
+    "sessions": 18,
+    "eng_s": 659
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLDISDEAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 17,
+    "new": 16,
+    "sessions": 17,
+    "eng_s": 53
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "GOOGLESPAM",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 9,
+    "new": 8,
+    "sessions": 9,
+    "eng_s": 133
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NOTYOURFAULT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 2,
+    "sessions": 3,
+    "eng_s": 42
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 2,
+    "sessions": 3,
+    "eng_s": 36
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "TRADESHOW-T1203",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 1,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "static-test-US",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 3,
+    "sessions": 2,
+    "eng_s": 10
+   },
+   {
+    "source": "Calculator",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 3
+   },
+   {
+    "source": "fb_ad",
+    "medium": "Winners-APLUS-FR-HQL-2-HC1",
+    "campaign": "Winners-APLUS-FR-HQL-2-HC1",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "20YEARSINSALES",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_organic",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es-eu",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 5,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin.com",
+    "medium": "referral",
+    "campaign": "unattributed (post-text link)",
+    "bucket": "li_ads",
+    "posttext": true,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   }
+  ],
+  "/freetraining-1-7481|this": [
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 71,
+    "new": 4,
+    "sessions": 73,
+    "eng_s": 6227
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 55,
+    "new": 1,
+    "sessions": 64,
+    "eng_s": 5764
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 53,
+    "new": 2,
+    "sessions": 58,
+    "eng_s": 2600
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLD-EMAIL-REPUTATION",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 14,
+    "new": 7,
+    "sessions": 16,
+    "eng_s": 663
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "2013SELLING",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 6,
+    "new": 0,
+    "sessions": 6,
+    "eng_s": 318
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 1,
+    "sessions": 5,
+    "eng_s": 693
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 1,
+    "sessions": 4,
+    "eng_s": 656
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "HARD-TO-REACH",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 72
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "B2BSALESCHANGED-AD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 2,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 1244
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 3
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLDISDEAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "GOOGLESPAM",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 42
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NOTYOURFAULT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 223
+   }
+  ],
+  "/freetraining-1-7481|prior": [
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 61,
+    "new": 0,
+    "sessions": 73,
+    "eng_s": 3064
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 56,
+    "new": 1,
+    "sessions": 61,
+    "eng_s": 4758
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 35,
+    "new": 0,
+    "sessions": 35,
+    "eng_s": 695
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "RT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 31,
+    "new": 26,
+    "sessions": 33,
+    "eng_s": 412
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLD-EMAIL-REPUTATION",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 17,
+    "new": 7,
+    "sessions": 19,
+    "eng_s": 77
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 9,
+    "new": 7,
+    "sessions": 11,
+    "eng_s": 366
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "2013SELLING",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 1,
+    "sessions": 5,
+    "eng_s": 431
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "COLDISDEAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 1,
+    "sessions": 5,
+    "eng_s": 133
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "HARD-TO-REACH",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 5,
+    "new": 0,
+    "sessions": 6,
+    "eng_s": 367
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "B2BSALESCHANGED-AD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 4,
+    "new": 0,
+    "sessions": 4,
+    "eng_s": 102
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 1,
+    "sessions": 3,
+    "eng_s": 39
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "rt-vsl",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 3,
+    "new": 2,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 2,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 13
+   },
+   {
+    "source": "facebook.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 52
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "GOOGLESPAM",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 154
+   },
+   {
+    "source": "fb_ad",
+    "medium": "paid_social",
+    "campaign": "NOTYOURFAULT",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 158
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin",
+    "medium": "fr-winners-bg2-ss-sd-es",
+    "campaign": "fr-winners-bg2-ss-sd-es",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "linkedin.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "li_org",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 0
+   }
+  ],
+  "/freetraining-booking-6842|d30": [
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 30,
+    "new": 31,
+    "sessions": 30,
+    "eng_s": 256
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 23,
+    "new": 23,
+    "sessions": 25,
+    "eng_s": 291
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 20,
+    "new": 20,
+    "sessions": 20,
+    "eng_s": 20
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 8,
+    "new": 8,
+    "sessions": 8,
+    "eng_s": 168
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 6,
+    "new": 10,
+    "sessions": 6,
+    "eng_s": 34
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 5,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 5,
+    "eng_s": 0
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 1336
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 1,
+    "sessions": 3,
+    "eng_s": 236
+   },
+   {
+    "source": "blog",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 3,
+    "sessions": 2,
+    "eng_s": 7
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 1,
+    "sessions": 2,
+    "eng_s": 726
+   },
+   {
+    "source": "google",
+    "medium": "organic",
+    "campaign": "(organic)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "ig",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 10
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 4
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 6
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 2,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 8
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 2,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 20
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 39
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 171
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 6
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 5
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 8
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 5
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 12
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 80
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 82
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fr",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 219
+   },
+   {
+    "source": "link.goadstra.com",
+    "medium": "referral",
+    "campaign": "(referral)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 3
+   },
+   {
+    "source": "linkedin",
+    "medium": "paid_social",
+    "campaign": "fr-winners-bg2-ss-sd-es-eu",
+    "bucket": "li_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 25
+   }
+  ],
+  "/freetraining-booking-6842|this": [
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 10,
+    "new": 10,
+    "sessions": 10,
+    "eng_s": 0
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 7,
+    "new": 7,
+    "sessions": 7,
+    "eng_s": 66
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 6,
+    "new": 10,
+    "sessions": 6,
+    "eng_s": 34
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 5,
+    "eng_s": 31
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 3,
+    "new": 4,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 4
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 2,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 8
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 2,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 12
+   }
+  ],
+  "/freetraining-booking-6842|prior": [
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 6,
+    "new": 5,
+    "sessions": 6,
+    "eng_s": 80
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 5,
+    "new": 5,
+    "sessions": 5,
+    "eng_s": 56
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 4,
+    "new": 4,
+    "sessions": 4,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 3,
+    "new": 3,
+    "sessions": 3,
+    "eng_s": 5
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 2,
+    "sessions": 2,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 6
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 9
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 8
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 5
+   },
+   {
+    "source": "email",
+    "medium": "newsletter",
+    "campaign": "newsletter",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 644
+   }
+  ],
+  "/confirmed|d30": [
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 2,
+    "new": 0,
+    "sessions": 2,
+    "eng_s": 128
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 2,
+    "new": 0,
+    "sessions": 3,
+    "eng_s": 130
+   },
+   {
+    "source": "(direct)",
+    "medium": "(none)",
+    "campaign": "(none)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   },
+   {
+    "source": "fb_ad",
+    "medium": "LT-WW-ABO-OA-WINNERS-BROAD",
+    "campaign": "LT-WW-ABO-OA-WINNERS-BROAD",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 38
+   },
+   {
+    "source": "fb_ad",
+    "medium": "LT-WWW-CBO-OA-WINNERS-A+-2",
+    "campaign": "LT-WWW-CBO-OA-WINNERS-A+-2",
+    "bucket": "meta_ads",
+    "posttext": false,
+    "users": 1,
+    "new": 1,
+    "sessions": 1,
+    "eng_s": 0
+   }
+  ],
+  "/confirmed|prior": [
+   {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "untracked",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 119
+   },
+   {
+    "source": "email",
+    "medium": "(not set)",
+    "campaign": "(not set)",
+    "bucket": "other",
+    "posttext": false,
+    "users": 1,
+    "new": 0,
+    "sessions": 1,
+    "eng_s": 0
+   }
+  ]
+ },
+ "by_source": [
+  {
+   "key": "li_ads",
+   "label": "LinkedIn ads",
+   "this": {
+    "vsl_users": 108,
+    "optin_users": 391,
+    "optin_to_vsl": 27.6,
+    "books": 5,
+    "vsl_to_book": 4.6,
+    "leads": 132,
+    "optin_rate": 33.8,
+    "optin_posttext_users": 1,
+    "vsl_posttext_users": 0
+   },
+   "prior": {
+    "vsl_users": 121,
+    "optin_users": 433,
+    "optin_to_vsl": 27.9,
+    "books": 4,
+    "vsl_to_book": 3.3,
+    "leads": 109,
+    "optin_rate": 25.2,
+    "optin_posttext_users": 4,
+    "vsl_posttext_users": 0
+   },
+   "d30": {
+    "vsl_users": 505,
+    "optin_users": 1787,
+    "optin_to_vsl": 28.3,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null,
+    "optin_posttext_users": 14,
+    "vsl_posttext_users": 2
+   }
+  },
+  {
+   "key": "meta_ads",
+   "label": "Meta ads",
+   "this": {
+    "vsl_users": 33,
+    "optin_users": 251,
+    "optin_to_vsl": 13.1,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": 29,
+    "optin_rate": 11.6
+   },
+   "prior": {
+    "vsl_users": 69,
+    "optin_users": 465,
+    "optin_to_vsl": 14.8,
+    "books": 2,
+    "vsl_to_book": 2.9,
+    "leads": 33,
+    "optin_rate": 7.1
+   },
+   "d30": {
+    "vsl_users": 231,
+    "optin_users": 1595,
+    "optin_to_vsl": 14.5,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   }
+  },
+  {
+   "key": "li_org",
+   "label": "LinkedIn organic",
+   "this": {
+    "vsl_users": 0,
+    "optin_users": 0,
+    "optin_to_vsl": null,
+    "books": 0,
+    "vsl_to_book": null,
+    "leads": null
+   },
+   "prior": {
+    "vsl_users": 1,
+    "optin_users": 0,
+    "optin_to_vsl": null,
+    "books": 0,
+    "vsl_to_book": 0.0,
+    "leads": null
+   },
+   "d30": {
+    "vsl_users": 3,
+    "optin_users": 0,
+    "optin_to_vsl": null,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   }
+  },
+  {
+   "key": "other",
+   "label": "Direct, email, IG, YouTube & other",
+   "this": {
+    "vsl_users": 6,
+    "optin_users": 23,
+    "optin_to_vsl": 26.1,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   },
+   "prior": {
+    "vsl_users": 18,
+    "optin_users": 71,
+    "optin_to_vsl": 25.4,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   },
+   "d30": {
+    "vsl_users": 125,
+    "optin_users": 321,
+    "optin_to_vsl": 38.9,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   }
+  },
+  {
+   "key": "untracked",
+   "label": "No source in GA4 ((not set))",
+   "this": {
+    "vsl_users": 71,
+    "optin_users": 176,
+    "optin_to_vsl": 40.3,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   },
+   "prior": {
+    "vsl_users": 35,
+    "optin_users": 10,
+    "optin_to_vsl": 350.0,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   },
+   "d30": {
+    "vsl_users": 173,
+    "optin_users": 211,
+    "optin_to_vsl": 82.0,
+    "books": null,
+    "vsl_to_book": null,
+    "leads": null
+   }
+  }
+ ],
+ "by_source_rest": {
+  "key": "rest",
+  "label": "Everything else (direct, email, IG, YouTube, no source)",
+  "this": {
+   "vsl_users": 77,
+   "optin_users": 199,
+   "optin_to_vsl": 38.7,
+   "books": 1,
+   "vsl_to_book": 1.3
+  },
+  "prior": {
+   "vsl_users": 53,
+   "optin_users": 81,
+   "optin_to_vsl": 65.4,
+   "books": 1,
+   "vsl_to_book": 1.9
+  },
+  "d30": {
+   "vsl_users": 298,
+   "optin_users": 532,
+   "optin_to_vsl": 56.0,
+   "books": null,
+   "vsl_to_book": null
+  }
+ },
+ "steps": {
+  "this": {
+   "optin_users": 824,
+   "vsl_users": 208,
+   "vsl_new_users": 17,
+   "booking_page_users": 53,
+   "confirmed_users": 0,
+   "vsl_eng_per_user_s": 89.0,
+   "books": 6,
+   "optin_to_vsl": 25.2,
+   "vsl_to_book": 2.9,
+   "leads": 165,
+   "optin_rate": 20.0,
+   "vsl_untracked_users": 71,
+   "vsl_untracked_pct": 34.1
+  },
+  "prior": {
+   "optin_users": 969,
+   "vsl_users": 243,
+   "vsl_new_users": 52,
+   "booking_page_users": 38,
+   "confirmed_users": 1,
+   "vsl_eng_per_user_s": 45.0,
+   "books": 7,
+   "optin_to_vsl": 25.1,
+   "vsl_to_book": 2.9,
+   "leads": 145,
+   "optin_rate": 15.0,
+   "vsl_untracked_users": 35,
+   "vsl_untracked_pct": 14.4
+  },
+  "d30": {
+   "optin_users": 3828,
+   "vsl_users": 1009,
+   "vsl_new_users": 216,
+   "booking_page_users": 205,
+   "confirmed_users": 5,
+   "vsl_eng_per_user_s": 65.0,
+   "books": null,
+   "optin_to_vsl": 26.4,
+   "vsl_to_book": null,
+   "vsl_untracked_users": 173,
+   "vsl_untracked_pct": 17.1
+  }
+ },
+ "device": {
+  "/saasreport|d30": {
+   "mobile": 2583,
+   "desktop": 1231,
+   "tablet": 17
+  },
+  "/saasreport|prior": {
+   "mobile": 693,
+   "desktop": 273,
+   "tablet": 3
+  },
+  "/freetraining-1-7481|d30": {
+   "mobile": 552,
+   "desktop": 452,
+   "tablet": 5
+  },
+  "/saasreport|this": {
+   "mobile": 546,
+   "desktop": 272,
+   "tablet": 6
+  },
+  "/freetraining-1-7481|prior": {
+   "mobile": 145,
+   "desktop": 97,
+   "tablet": 1
+  },
+  "/freetraining-1-7481|this": {
+   "mobile": 108,
+   "desktop": 99,
+   "tablet": 1
+  }
+ },
+ "daily": {
+  "/saasreport": {
+   "2026-12-14": 178,
+   "2026-12-21": 171,
+   "2026-12-15": 166,
+   "2026-12-22": 164,
+   "2026-12-16": 159,
+   "2026-12-13": 151,
+   "2026-12-20": 125,
+   "2026-12-17": 118,
+   "2026-12-11": 115,
+   "2026-12-12": 111,
+   "2026-12-19": 108,
+   "2026-12-18": 103,
+   "2026-12-23": 103,
+   "2026-12-24": 74
+  },
+  "/freetraining-1-7481": {
+   "2026-12-16": 56,
+   "2026-12-21": 48,
+   "2026-12-22": 43,
+   "2026-12-15": 40,
+   "2026-12-14": 39,
+   "2026-12-11": 33,
+   "2026-12-18": 32,
+   "2026-12-17": 31,
+   "2026-12-13": 30,
+   "2026-12-23": 30,
+   "2026-12-20": 27,
+   "2026-12-12": 23,
+   "2026-12-19": 19,
+   "2026-12-24": 19
+  },
+  "/freetraining-booking-6842": {
+   "2026-12-20": 14,
+   "2026-12-22": 10,
+   "2026-12-11": 8,
+   "2026-12-19": 8,
+   "2026-12-12": 7,
+   "2026-12-15": 7,
+   "2026-12-18": 7,
+   "2026-12-23": 7,
+   "2026-12-16": 5,
+   "2026-12-13": 4,
+   "2026-12-17": 4,
+   "2026-12-24": 4,
+   "2026-12-14": 3,
+   "2026-12-21": 3
+  },
+  "/confirmed": {
+   "2026-12-16": 1,
+   "2026-12-17": 1
+  }
+ },
+ "tracking": {
+  "key_events_total": 0,
+  "confirmed_vs_books": [
+   0,
+   6
+  ],
+  "vsl_untracked_pct": 34.1,
+  "li_ads_campaign_in_medium": [
+   "fr-winners-bg2-ss-sd-es-eu",
+   "paid_social"
+  ],
+  "li_ads_campaigns": [
+   "fr-winners-bg2-ss-sd-es",
+   "fr-winners-bg2-ss-sd-es-eu",
+   "static-test-US"
+  ],
+  "li_ads_posttext_optin_users": 1,
+  "meta_campaign_in_medium": [
+   "Winners-APLUS-FR-HQL-2-HC1",
+   "paid_social"
+  ],
+  "meta_campaigns": [
+   "2013SELLING",
+   "20YEARSINSALES",
+   "B2BSALESCHANGED-AD",
+   "COLD-EMAIL-REPUTATION",
+   "COLDISDEAD",
+   "GOOGLESPAM",
+   "HARD-TO-REACH",
+   "NOTYOURFAULT",
+   "RT",
+   "TRADESHOW-T1203",
+   "Winners-APLUS-FR-HQL-2-HC1"
+  ],
+  "booking_page_sources_this": [
+   [
+    "email",
+    10
+   ],
+   [
+    "(direct)",
+    7
+   ],
+   [
+    "email",
+    6
+   ],
+   [
+    "email",
+    5
+   ],
+   [
+    "email",
+    4
+   ],
+   [
+    "(not set)",
+    3
+   ],
+   [
+    "email",
+    3
+   ],
+   [
+    "email",
+    2
+   ],
+   [
+    "email",
+    2
+   ],
+   [
+    "email",
+    2
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ],
+   [
+    "email",
+    1
+   ]
+  ],
+  "meta_optin_eng_per_user_s": 8.0,
+  "li_optin_eng_per_user_s": 36.0
+ },
+ "by_ad": [
+  {
+   "source": "(not set)",
+   "ad": "(not set)",
+   "vsl_users": 67,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "linkedin",
+   "ad": "coldgraveyard",
+   "vsl_users": 55,
+   "books": 8,
+   "vsl_to_book": 14.5
+  },
+  {
+   "source": "linkedin",
+   "ad": "deadcold",
+   "vsl_users": 48,
+   "books": 3,
+   "vsl_to_book": 6.2
+  },
+  {
+   "source": "fb_ad",
+   "ad": "COLD-EMAIL-REPUTATION-AD",
+   "vsl_users": 14,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "2013SELLING-AD",
+   "vsl_users": 6,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "(not set)",
+   "ad": "",
+   "vsl_users": 4,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "linkedin",
+   "ad": "STATIC-same-50-firm-list-eu",
+   "vsl_users": 4,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "(direct)",
+   "ad": "(not set)",
+   "vsl_users": 3,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "100K-DEALS-RT",
+   "vsl_users": 3,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "HARD-TO-REACH-AD",
+   "vsl_users": 3,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "B2BSALESCHANGED-AD",
+   "vsl_users": 2,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "LIADS-RT",
+   "vsl_users": 2,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "(direct)",
+   "ad": "",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "email",
+   "ad": "(not set)",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "COLDISDEAD-AD",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "GOOGLESPAM-AD",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "fb_ad",
+   "ad": "NOTYOURFAULT-AD",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "ig",
+   "ad": "(not set)",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  },
+  {
+   "source": "linkedin",
+   "ad": "T1205-LI-EU-DEADCOLD-STATIC-v1",
+   "vsl_users": 1,
+   "books": 0,
+   "vsl_to_book": 0.0
+  }
+ ],
+ "notes_extra": [
+  "Per ad (VSL visitors \u2192 books, this week): (not set) 67 \u2192 0 (0.0%); coldgraveyard 55 \u2192 8 (14.5%); deadcold 48 \u2192 3 (6.2%)."
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "eventName"
+  },
+  {
+   "name": "isKeyEvent"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10727"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "session_start"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8706"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7506"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "user_engagement"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3248"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "scroll"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "474"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "page_view"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "148"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "session_start"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "111"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "click"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "97"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "93"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "book_strategy_call"
+    },
+    {
+     "value": "true"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "76"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "user_engagement"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "72"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "book_strategy_call"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "scroll"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "form_start"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "file_download"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "book_strategy_call"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "click"
+    },
+    {
+     "value": ""
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "video_start"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 18,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/New_York"
+ },
+ "propertyQuota": {
+  "tokensPerDay": {
+   "consumed": 1,
+   "remaining": 199885
+  },
+  "tokensPerHour": {
+   "consumed": 1,
+   "remaining": 39999
+  },
+  "concurrentRequests": {
+   "consumed": 0,
+   "remaining": 5
+  },
+  "serverErrorsPerProjectPerHour": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "potentiallyThresholdedRequestsPerHour": {
+   "consumed": 0,
+   "remaining": 120
+  },
+  "tokensPerProjectPerHour": {
+   "consumed": 1,
+   "remaining": 13997
+  }
+ },
+ "kind": "analyticsData#runReport"
+}

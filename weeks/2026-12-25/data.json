@@ -1,0 +1,1989 @@
+{
+ "window": {
+  "this": "Fri 2026-12-18 \u2013 Thu 2026-12-24 ET",
+  "prior": "Fri 2026-12-11 \u2013 Thu 2026-12-17 ET"
+ },
+ "spend": {
+  "total": {
+   "this": 2730.38,
+   "prior": 3443.32
+  },
+  "li": {
+   "this": 1706.65,
+   "prior": 1995.03
+  },
+  "li_rt": 0.0,
+  "li_prosp": 1706.65,
+  "meta_est": {
+   "this": 1023.73,
+   "prior": 1448.29,
+   "per_day": 0,
+   "actual": true,
+   "heat_actual": {
+    "this": 1023.73,
+    "prior": 1448.29
+   },
+   "method": "Meta Heat account lead-gen actual (1023.73 this week, 1448.29 prior). Old locked account excluded. BTD and IG boosts excluded."
+  }
+ },
+ "li_total": {
+  "this": {
+   "spend": 1706.65,
+   "imp": 29634,
+   "clk": 510,
+   "conv": 0,
+   "ctr": 1.72,
+   "cpc": 3.35,
+   "cpm": 57.6
+  },
+  "prior": {
+   "spend": 1995.03,
+   "imp": 33134,
+   "clk": 498,
+   "conv": 0,
+   "ctr": 1.5,
+   "cpc": 4.01,
+   "cpm": 60.2
+  }
+ },
+ "li_camp": {
+  "this": [
+   {
+    "spend": 1049.2,
+    "imp": 10680,
+    "clk": 216,
+    "lpc": 216,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg2-ss-sd-es",
+    "label": "bg2 US",
+    "ctr": 2.02,
+    "cpc": 4.86,
+    "cpm": 98.2,
+    "freq": 1.0
+   },
+   {
+    "spend": 657.45,
+    "imp": 18954,
+    "clk": 294,
+    "lpc": 294,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg2-ss-sd-es-eu",
+    "label": "bg2 EU",
+    "ctr": 1.55,
+    "cpc": 2.24,
+    "cpm": 34.7,
+    "freq": 1.0
+   },
+   {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg1-hc-rm-ml",
+    "label": "bg1 US",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "freq": 1.0
+   },
+   {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "rt-vsl",
+    "label": "retargeting (rt-vsl)",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "freq": 1.0
+   },
+   {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg1-hc-rm-ml-eu",
+    "label": "bg1 EU",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "freq": 1.0
+   }
+  ],
+  "prior": [
+   {
+    "spend": 1176.62,
+    "imp": 11744,
+    "clk": 197,
+    "lpc": 197,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg2-ss-sd-es",
+    "label": "bg2 US",
+    "ctr": 1.68,
+    "cpc": 5.97,
+    "cpm": 100.2,
+    "freq": 1.0
+   },
+   {
+    "spend": 698.17,
+    "imp": 20666,
+    "clk": 296,
+    "lpc": 296,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg2-ss-sd-es-eu",
+    "label": "bg2 EU",
+    "ctr": 1.43,
+    "cpc": 2.36,
+    "cpm": 33.8,
+    "freq": 1.0
+   },
+   {
+    "spend": 120.24,
+    "imp": 724,
+    "clk": 5,
+    "lpc": 5,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "rt-vsl",
+    "label": "retargeting (rt-vsl)",
+    "ctr": 0.69,
+    "cpc": 24.05,
+    "cpm": 166.1,
+    "freq": 1.0
+   },
+   {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg1-hc-rm-ml",
+    "label": "bg1 US",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "freq": 1.0
+   },
+   {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "fr-winners-bg1-hc-rm-ml-eu",
+    "label": "bg1 EU",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "freq": 1.0
+   },
+   {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "static-test-US",
+    "label": "static-test-US",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "freq": 1.0
+   }
+  ]
+ },
+ "li_daily": {
+  "2026-11-25": {
+   "spend": 216.61,
+   "imp": 3559,
+   "clk": 67,
+   "cpm": 60.9,
+   "ctr": 1.88
+  },
+  "2026-11-26": {
+   "spend": 222.9,
+   "imp": 3304,
+   "clk": 69,
+   "cpm": 67.5,
+   "ctr": 2.09
+  },
+  "2026-11-27": {
+   "spend": 208.76,
+   "imp": 2808,
+   "clk": 51,
+   "cpm": 74.3,
+   "ctr": 1.82
+  },
+  "2026-11-28": {
+   "spend": 139.19,
+   "imp": 1562,
+   "clk": 38,
+   "cpm": 89.1,
+   "ctr": 2.43
+  },
+  "2026-11-29": {
+   "spend": 119.03,
+   "imp": 1768,
+   "clk": 25,
+   "cpm": 67.3,
+   "ctr": 1.41
+  },
+  "2026-11-30": {
+   "spend": 213.91,
+   "imp": 3621,
+   "clk": 51,
+   "cpm": 59.1,
+   "ctr": 1.41
+  },
+  "2026-12-01": {
+   "spend": 223.23,
+   "imp": 3815,
+   "clk": 70,
+   "cpm": 58.5,
+   "ctr": 1.83
+  },
+  "2026-12-02": {
+   "spend": 217.51,
+   "imp": 3993,
+   "clk": 76,
+   "cpm": 54.5,
+   "ctr": 1.9
+  },
+  "2026-12-03": {
+   "spend": 250.75,
+   "imp": 5239,
+   "clk": 81,
+   "cpm": 47.9,
+   "ctr": 1.55
+  },
+  "2026-12-04": {
+   "spend": 233.61,
+   "imp": 3715,
+   "clk": 69,
+   "cpm": 62.9,
+   "ctr": 1.86
+  },
+  "2026-12-05": {
+   "spend": 265.14,
+   "imp": 4683,
+   "clk": 71,
+   "cpm": 56.6,
+   "ctr": 1.52
+  },
+  "2026-12-06": {
+   "spend": 246.66,
+   "imp": 4402,
+   "clk": 62,
+   "cpm": 56.0,
+   "ctr": 1.41
+  },
+  "2026-12-07": {
+   "spend": 317.98,
+   "imp": 6143,
+   "clk": 74,
+   "cpm": 51.8,
+   "ctr": 1.2
+  },
+  "2026-12-08": {
+   "spend": 338.12,
+   "imp": 5074,
+   "clk": 84,
+   "cpm": 66.6,
+   "ctr": 1.66
+  },
+  "2026-12-09": {
+   "spend": 339.64,
+   "imp": 5454,
+   "clk": 91,
+   "cpm": 62.3,
+   "ctr": 1.67
+  },
+  "2026-12-10": {
+   "spend": 327.52,
+   "imp": 5171,
+   "clk": 84,
+   "cpm": 63.3,
+   "ctr": 1.62
+  },
+  "2026-12-11": {
+   "spend": 319.88,
+   "imp": 4646,
+   "clk": 73,
+   "cpm": 68.9,
+   "ctr": 1.57
+  },
+  "2026-12-12": {
+   "spend": 225.72,
+   "imp": 3818,
+   "clk": 49,
+   "cpm": 59.1,
+   "ctr": 1.28
+  },
+  "2026-12-13": {
+   "spend": 200.85,
+   "imp": 3073,
+   "clk": 50,
+   "cpm": 65.4,
+   "ctr": 1.63
+  },
+  "2026-12-14": {
+   "spend": 309.36,
+   "imp": 6410,
+   "clk": 91,
+   "cpm": 48.3,
+   "ctr": 1.42
+  },
+  "2026-12-15": {
+   "spend": 334.03,
+   "imp": 5634,
+   "clk": 84,
+   "cpm": 59.3,
+   "ctr": 1.49
+  },
+  "2026-12-16": {
+   "spend": 317.34,
+   "imp": 5369,
+   "clk": 82,
+   "cpm": 59.1,
+   "ctr": 1.53
+  },
+  "2026-12-17": {
+   "spend": 287.9,
+   "imp": 4184,
+   "clk": 69,
+   "cpm": 68.8,
+   "ctr": 1.65
+  },
+  "2026-12-18": {
+   "spend": 268.28,
+   "imp": 4623,
+   "clk": 57,
+   "cpm": 58.0,
+   "ctr": 1.23
+  },
+  "2026-12-19": {
+   "spend": 198.66,
+   "imp": 3198,
+   "clk": 56,
+   "cpm": 62.1,
+   "ctr": 1.75
+  },
+  "2026-12-20": {
+   "spend": 179.36,
+   "imp": 4097,
+   "clk": 63,
+   "cpm": 43.8,
+   "ctr": 1.54
+  },
+  "2026-12-21": {
+   "spend": 284.62,
+   "imp": 5200,
+   "clk": 108,
+   "cpm": 54.7,
+   "ctr": 2.08
+  },
+  "2026-12-22": {
+   "spend": 302.7,
+   "imp": 6091,
+   "clk": 113,
+   "cpm": 49.7,
+   "ctr": 1.86
+  },
+  "2026-12-23": {
+   "spend": 301.47,
+   "imp": 4239,
+   "clk": 70,
+   "cpm": 71.1,
+   "ctr": 1.65
+  },
+  "2026-12-24": {
+   "spend": 171.55,
+   "imp": 2186,
+   "clk": 43,
+   "cpm": 78.5,
+   "ctr": 1.97
+  }
+ },
+ "li_camp_daily": {
+  "bg2 EU": {
+   "2026-12-18": {
+    "spend": 104.79,
+    "imp": 2821,
+    "clk": 30,
+    "cpm": 37.1,
+    "ctr": 1.06
+   },
+   "2026-12-19": {
+    "spend": 72.27,
+    "imp": 2015,
+    "clk": 35,
+    "cpm": 35.9,
+    "ctr": 1.74
+   },
+   "2026-12-20": {
+    "spend": 71.81,
+    "imp": 2787,
+    "clk": 36,
+    "cpm": 25.8,
+    "ctr": 1.29
+   },
+   "2026-12-21": {
+    "spend": 112.74,
+    "imp": 3349,
+    "clk": 67,
+    "cpm": 33.7,
+    "ctr": 2.0
+   },
+   "2026-12-22": {
+    "spend": 113.9,
+    "imp": 3994,
+    "clk": 70,
+    "cpm": 28.5,
+    "ctr": 1.75
+   },
+   "2026-12-23": {
+    "spend": 115.41,
+    "imp": 2580,
+    "clk": 28,
+    "cpm": 44.7,
+    "ctr": 1.09
+   },
+   "2026-12-24": {
+    "spend": 66.52,
+    "imp": 1408,
+    "clk": 28,
+    "cpm": 47.2,
+    "ctr": 1.99
+   }
+  },
+  "bg2 US": {
+   "2026-12-18": {
+    "spend": 163.49,
+    "imp": 1802,
+    "clk": 27,
+    "cpm": 90.7,
+    "ctr": 1.5
+   },
+   "2026-12-19": {
+    "spend": 126.39,
+    "imp": 1183,
+    "clk": 21,
+    "cpm": 106.8,
+    "ctr": 1.78
+   },
+   "2026-12-20": {
+    "spend": 107.55,
+    "imp": 1310,
+    "clk": 27,
+    "cpm": 82.1,
+    "ctr": 2.06
+   },
+   "2026-12-21": {
+    "spend": 171.88,
+    "imp": 1851,
+    "clk": 41,
+    "cpm": 92.9,
+    "ctr": 2.22
+   },
+   "2026-12-22": {
+    "spend": 188.8,
+    "imp": 2097,
+    "clk": 43,
+    "cpm": 90.0,
+    "ctr": 2.05
+   },
+   "2026-12-23": {
+    "spend": 186.06,
+    "imp": 1659,
+    "clk": 42,
+    "cpm": 112.2,
+    "ctr": 2.53
+   },
+   "2026-12-24": {
+    "spend": 105.03,
+    "imp": 778,
+    "clk": 15,
+    "cpm": 135.0,
+    "ctr": 1.93
+   }
+  },
+  "bg1 US": {
+   "2026-12-18": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   },
+   "2026-12-19": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   },
+   "2026-12-21": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   },
+   "2026-12-23": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   }
+  },
+  "retargeting (rt-vsl)": {
+   "2026-12-18": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   },
+   "2026-12-22": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   }
+  },
+  "bg1 EU": {
+   "2026-12-21": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   },
+   "2026-12-22": {
+    "spend": 0.0,
+    "imp": 0,
+    "clk": 0,
+    "cpm": 0.0,
+    "ctr": 0.0
+   }
+  }
+ },
+ "li_cr": {
+  "this": [
+   {
+    "spend": 1049.2,
+    "imp": 10680,
+    "clk": 216,
+    "lpc": 216,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "coldgraveyard",
+    "camp": "bg2 US",
+    "ctr": 2.02,
+    "cpc": 4.86,
+    "cpm": 98.2,
+    "freq": 1.0
+   },
+   {
+    "spend": 575.98,
+    "imp": 17209,
+    "clk": 273,
+    "lpc": 273,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "deadcold",
+    "camp": "bg2 EU",
+    "ctr": 1.59,
+    "cpc": 2.11,
+    "cpm": 33.5,
+    "freq": 1.0
+   },
+   {
+    "spend": 24.47,
+    "imp": 519,
+    "clk": 15,
+    "lpc": 15,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "STATIC-same-50-firm-list-eu",
+    "camp": "bg2 EU",
+    "ctr": 2.89,
+    "cpc": 1.63,
+    "cpm": 47.1,
+    "freq": 1.0
+   },
+   {
+    "spend": 21.33,
+    "imp": 553,
+    "clk": 2,
+    "lpc": 2,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "T1205-LI-EU-DEADCOLD-STATIC-v1",
+    "camp": "bg2 EU",
+    "ctr": 0.36,
+    "cpc": 10.66,
+    "cpm": 38.6,
+    "freq": 1.0
+   },
+   {
+    "spend": 19.25,
+    "imp": 344,
+    "clk": 3,
+    "lpc": 3,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "STATIC-team-not-tied-to-number-eu",
+    "camp": "bg2 EU",
+    "ctr": 0.87,
+    "cpc": 6.42,
+    "cpm": 56.0,
+    "freq": 1.0
+   },
+   {
+    "spend": 14.83,
+    "imp": 289,
+    "clk": 1,
+    "lpc": 1,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "STATIC-sent-delivered-ghosted-eu",
+    "camp": "bg2 EU",
+    "ctr": 0.35,
+    "cpc": 14.83,
+    "cpm": 51.3,
+    "freq": 1.0
+   }
+  ],
+  "prior": [
+   {
+    "spend": 1034.25,
+    "imp": 10559,
+    "clk": 179,
+    "lpc": 179,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "coldgraveyard",
+    "camp": "bg2 US",
+    "ctr": 1.7,
+    "cpc": 5.78,
+    "cpm": 97.9,
+    "freq": 1.0
+   },
+   {
+    "spend": 669.62,
+    "imp": 19895,
+    "clk": 285,
+    "lpc": 285,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "deadcold",
+    "camp": "bg2 EU",
+    "ctr": 1.43,
+    "cpc": 2.35,
+    "cpm": 33.7,
+    "freq": 1.0
+   },
+   {
+    "spend": 106.81,
+    "imp": 840,
+    "clk": 15,
+    "lpc": 15,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "2013selling_v2_inmails",
+    "camp": "bg2 US",
+    "ctr": 1.79,
+    "cpc": 7.12,
+    "cpm": 127.2,
+    "freq": 1.0
+   },
+   {
+    "spend": 45.24,
+    "imp": 171,
+    "clk": 1,
+    "lpc": 1,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "robertwray1",
+    "camp": "retargeting (rt-vsl)",
+    "ctr": 0.58,
+    "cpc": 45.24,
+    "cpm": 264.6,
+    "freq": 1.0
+   },
+   {
+    "spend": 42.22,
+    "imp": 290,
+    "clk": 4,
+    "lpc": 4,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "robertwray2",
+    "camp": "retargeting (rt-vsl)",
+    "ctr": 1.38,
+    "cpc": 10.55,
+    "cpm": 145.6,
+    "freq": 1.0
+   },
+   {
+    "spend": 35.56,
+    "imp": 345,
+    "clk": 3,
+    "lpc": 3,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "STATIC-sent-delivered-ghosted_v2",
+    "camp": "bg2 US",
+    "ctr": 0.87,
+    "cpc": 11.85,
+    "cpm": 103.1,
+    "freq": 1.0
+   },
+   {
+    "spend": 12.38,
+    "imp": 339,
+    "clk": 4,
+    "lpc": 4,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "STATIC-team-not-tied-to-number-eu",
+    "camp": "bg2 EU",
+    "ctr": 1.18,
+    "cpc": 3.1,
+    "cpm": 36.5,
+    "freq": 1.0
+   },
+   {
+    "spend": 10.1,
+    "imp": 79,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "timmoran",
+    "camp": "retargeting (rt-vsl)",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 127.8,
+    "freq": 1.0
+   },
+   {
+    "spend": 9.79,
+    "imp": 88,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "masterclass-training-video",
+    "camp": "retargeting (rt-vsl)",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 111.2,
+    "freq": 1.0
+   },
+   {
+    "spend": 8.43,
+    "imp": 207,
+    "clk": 4,
+    "lpc": 4,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "STATIC-same-50-firm-list-eu",
+    "camp": "bg2 EU",
+    "ctr": 1.93,
+    "cpc": 2.11,
+    "cpm": 40.7,
+    "freq": 1.0
+   },
+   {
+    "spend": 5.23,
+    "imp": 32,
+    "clk": 0,
+    "lpc": 0,
+    "conv": 0,
+    "reach": 0,
+    "vv": 0,
+    "name": "RT-testimonial-reel-2026-11-09",
+    "camp": "retargeting (rt-vsl)",
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 163.4,
+    "freq": 1.0
+   }
+  ]
+ },
+ "budgets_now": [
+  {
+   "name": "fr-winners-bg2-ss-sd-es",
+   "daily": 80.0,
+   "status": "ACTIVE"
+  },
+  {
+   "name": "fr-winners-bg2-ss-sd-es-eu",
+   "daily": 50.0,
+   "status": "ACTIVE"
+  }
+ ],
+ "leads": {
+  "this": {
+   "total": 165,
+   "by_ch": {
+    "Meta ads": 29,
+    "LinkedIn ads": 132,
+    "Organic (5 Ways report)": 3,
+    "Other": 1
+   },
+   "qlead": 107,
+   "qlead_by_ch": {
+    "Meta ads": 22,
+    "LinkedIn ads": 84,
+    "Organic (5 Ways report)": 1
+   },
+   "li_utm": {
+    "deadcold": 64,
+    "coldgraveyard": 64,
+    "STATIC-same-50-firm-list-eu": 3,
+    "T1205-LI-EU-DEADCOLD-STATIC-v1": 1
+   },
+   "meta_utm": {
+    "NOTYOURFAULT": 1,
+    "COLD-EMAIL-REPUTATION": 8,
+    "Meta paid, no ad set in UTM": 1,
+    "HARD-TO-REACH": 4,
+    "RT": 4,
+    "2013SELLING": 6,
+    "B2BSALESCHANGED-AD": 3,
+    "FR-WINNERS2": 1,
+    "COLDISDEAD": 1
+   },
+   "by_day": {
+    "2026-12-18": 24,
+    "2026-12-19": 16,
+    "2026-12-20": 21,
+    "2026-12-21": 33,
+    "2026-12-22": 38,
+    "2026-12-23": 21,
+    "2026-12-24": 12
+   }
+  },
+  "prior": {
+   "total": 145,
+   "by_ch": {
+    "LinkedIn ads": 109,
+    "Meta ads": 33,
+    "Organic (5 Ways report)": 1,
+    "Other": 2
+   },
+   "qlead": 112,
+   "qlead_by_ch": {
+    "LinkedIn ads": 83,
+    "Meta ads": 26,
+    "Organic (5 Ways report)": 1,
+    "Other": 2
+   },
+   "li_utm": {
+    "coldgraveyard": 40,
+    "deadcold": 64,
+    "2013selling_v2_inmails": 2,
+    "STATIC-team-not-tied-to-number-eu": 1,
+    "STATIC-sent-delivered-ghosted-eu": 1,
+    "drypipe_v2": 1
+   },
+   "meta_utm": {
+    "RT": 5,
+    "COLD-EMAIL-REPUTATION": 11,
+    "HARD-TO-REACH": 5,
+    "2013SELLING": 3,
+    "COLDISDEAD": 2,
+    "B2BSALESCHANGED-AD": 6,
+    "GOOGLESPAM": 1
+   },
+   "by_day": {
+    "2026-12-11": 24,
+    "2026-12-12": 14,
+    "2026-12-13": 12,
+    "2026-12-14": 21,
+    "2026-12-15": 23,
+    "2026-12-16": 28,
+    "2026-12-17": 23
+   }
+  }
+ },
+ "books": {
+  "this": {
+   "strategy": 14,
+   "people": 14,
+   "q": 13,
+   "unk": 0,
+   "by_ch": {
+    "Meta ads": {
+     "books": 1,
+     "q": 1,
+     "unk": 0,
+     "cancel": 0,
+     "noshow": 1
+    },
+    "LinkedIn ads": {
+     "books": 12,
+     "q": 12,
+     "unk": 0,
+     "cancel": 3,
+     "noshow": 0
+    },
+    "Organic other": {
+     "books": 1,
+     "q": 0,
+     "unk": 0,
+     "cancel": 0,
+     "noshow": 0
+    }
+   },
+   "by_cr": [
+    {
+     "cr": "coldgraveyard",
+     "ch": "LinkedIn ads",
+     "books": 8,
+     "q": 8,
+     "self": 4
+    },
+    {
+     "cr": "deadcold",
+     "ch": "LinkedIn ads",
+     "books": 3,
+     "q": 3,
+     "self": 1
+    },
+    {
+     "cr": "VRM-ADFRAMEWORK",
+     "ch": "Meta ads",
+     "books": 1,
+     "q": 1,
+     "self": 0
+    },
+    {
+     "cr": "Post-text link (no UTMs, linkedin.com referrer)",
+     "ch": "LinkedIn ads",
+     "books": 1,
+     "q": 1,
+     "self": 0
+    }
+   ],
+   "scopes": 3,
+   "scopes_by_ch": {
+    "LinkedIn ads": 3
+   },
+   "scope_list": [
+    "Anna R. \u2014 2026-12-21 \u2014 LinkedIn ads (coldgraveyard)",
+    "Aernout M. \u2014 2026-12-21 \u2014 LinkedIn ads (deadcold)",
+    "Ben J. \u2014 2026-12-18 \u2014 LinkedIn ads (coldgraveyard)"
+   ],
+   "self_booked": 6,
+   "by_ch_self": {
+    "LinkedIn ads": 5,
+    "Organic other": 1
+   },
+   "roster": [
+    {
+     "day": "2026-12-22",
+     "date": "2026-12-22",
+     "name": "Darren B.",
+     "ch": "Meta ads",
+     "ad": "VRM-ADFRAMEWORK",
+     "q": 1,
+     "state": "noshow",
+     "status": "noshow",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-22",
+     "date": "2026-12-22",
+     "name": "Adrienne L.",
+     "ch": "LinkedIn ads",
+     "ad": "Post-text link (no UTMs, linkedin.com referrer)",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-22",
+     "date": "2026-12-22",
+     "name": "Eric M.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-23",
+     "date": "2026-12-23",
+     "name": "John M.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-20",
+     "date": "2026-12-20",
+     "name": "Hussein E.",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-21",
+     "date": "2026-12-21",
+     "name": "Willem C.",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-21",
+     "date": "2026-12-21",
+     "name": "Jocelyn M.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-22",
+     "date": "2026-12-22",
+     "name": "Perry S.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-23",
+     "date": "2026-12-23",
+     "name": "Aleksey V.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-23",
+     "date": "2026-12-23",
+     "name": "Mike P.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-23",
+     "date": "2026-12-23",
+     "name": "Bret S.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-24",
+     "date": "2026-12-24",
+     "name": "Vasily",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-24",
+     "date": "2026-12-24",
+     "name": "Jim S.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-24",
+     "date": "2026-12-24",
+     "name": "Youssef O.",
+     "ch": "Organic other",
+     "ad": "/saasreport",
+     "q": 0,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": true,
+     "offer_asked": false
+    }
+   ]
+  },
+  "prior": {
+   "strategy": 17,
+   "people": 17,
+   "q": 16,
+   "unk": 0,
+   "by_ch": {
+    "Meta ads": {
+     "books": 4,
+     "q": 4,
+     "unk": 0,
+     "cancel": 1,
+     "noshow": 1
+    },
+    "LinkedIn ads": {
+     "books": 12,
+     "q": 11,
+     "unk": 0,
+     "cancel": 3,
+     "noshow": 3
+    },
+    "Organic other": {
+     "books": 1,
+     "q": 1,
+     "unk": 0,
+     "cancel": 0,
+     "noshow": 1
+    }
+   },
+   "by_cr": [
+    {
+     "cr": "deadcold",
+     "ch": "LinkedIn ads",
+     "books": 5,
+     "q": 4,
+     "self": 1
+    },
+    {
+     "cr": "coldgraveyard",
+     "ch": "LinkedIn ads",
+     "books": 4,
+     "q": 4,
+     "self": 2
+    },
+    {
+     "cr": "COLD-EMAIL-REPUTATION-AD",
+     "ch": "Meta ads",
+     "books": 3,
+     "q": 3,
+     "self": 1
+    },
+    {
+     "cr": "TOF-FR-WHYTF-W2",
+     "ch": "Meta ads",
+     "books": 1,
+     "q": 1,
+     "self": 1
+    },
+    {
+     "cr": "2013selling",
+     "ch": "LinkedIn ads",
+     "books": 1,
+     "q": 1,
+     "self": 0
+    },
+    {
+     "cr": "drypipe",
+     "ch": "LinkedIn ads",
+     "books": 1,
+     "q": 1,
+     "self": 0
+    },
+    {
+     "cr": "STATIC-team-not-tied-to-number-eu",
+     "ch": "LinkedIn ads",
+     "books": 1,
+     "q": 1,
+     "self": 1
+    }
+   ],
+   "scopes": 4,
+   "scopes_by_ch": {
+    "LinkedIn ads": 2,
+    "Meta ads": 2
+   },
+   "scope_list": [
+    "Alan R. \u2014 2026-12-15 \u2014 LinkedIn ads (drypipe2)",
+    "Constantin A. \u2014 2026-12-11 \u2014 Meta ads (100K-DEALS-RT)",
+    "Berkeley B. \u2014 2026-12-11 \u2014 LinkedIn ads (coldgraveyard)",
+    "David G. \u2014 2026-12-11 \u2014 Meta ads (COLD-EMAIL-REPUTATION-AD)"
+   ],
+   "self_booked": 7,
+   "by_ch_self": {
+    "Meta ads": 2,
+    "LinkedIn ads": 4,
+    "Organic other": 1
+   },
+   "roster": [
+    {
+     "day": "2026-12-17",
+     "date": "2026-12-17",
+     "name": "Peter I.",
+     "ch": "Meta ads",
+     "ad": "TOF-FR-WHYTF-W2",
+     "q": 1,
+     "state": "showed",
+     "status": "showed",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-14",
+     "date": "2026-12-14",
+     "name": "Tim M.",
+     "ch": "LinkedIn ads",
+     "ad": "2013selling",
+     "q": 1,
+     "state": "noshow",
+     "status": "noshow",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-14",
+     "date": "2026-12-14",
+     "name": "Gareth C.",
+     "ch": "LinkedIn ads",
+     "ad": "drypipe",
+     "q": 1,
+     "state": "showed",
+     "status": "showed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-15",
+     "date": "2026-12-15",
+     "name": "Edward R.",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "noshow",
+     "status": "noshow",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-11",
+     "date": "2026-12-11",
+     "name": "David G.",
+     "ch": "Meta ads",
+     "ad": "COLD-EMAIL-REPUTATION-AD",
+     "q": 1,
+     "state": "showed",
+     "status": "showed",
+     "self": false,
+     "offer_asked": true
+    },
+    {
+     "day": "2026-12-11",
+     "date": "2026-12-11",
+     "name": "Niels G.",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "showed",
+     "status": "showed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-11",
+     "date": "2026-12-11",
+     "name": "Laura",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-11",
+     "date": "2026-12-11",
+     "name": "Stuart C.",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-11",
+     "date": "2026-12-11",
+     "name": "Aaron C.",
+     "ch": "Meta ads",
+     "ad": "COLD-EMAIL-REPUTATION-AD",
+     "q": 1,
+     "state": "noshow",
+     "status": "noshow",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-11",
+     "date": "2026-12-11",
+     "name": "John M.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "noshow",
+     "status": "noshow",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-14",
+     "date": "2026-12-14",
+     "name": "Sergiy K.",
+     "ch": "LinkedIn ads",
+     "ad": "STATIC-team-not-tied-to-number-eu",
+     "q": 1,
+     "state": "showed",
+     "status": "showed",
+     "self": true,
+     "offer_asked": true
+    },
+    {
+     "day": "2026-12-15",
+     "date": "2026-12-15",
+     "name": "Desmond C.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-15",
+     "date": "2026-12-15",
+     "name": "Kevin",
+     "ch": "Meta ads",
+     "ad": "COLD-EMAIL-REPUTATION-AD",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-16",
+     "date": "2026-12-16",
+     "name": "Satya M.",
+     "ch": "Organic other",
+     "ad": "/training-free",
+     "q": 1,
+     "state": "noshow",
+     "status": "noshow",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-15",
+     "date": "2026-12-15",
+     "name": "Sheila M.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "cancelled",
+     "status": "cancelled",
+     "self": false,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-16",
+     "date": "2026-12-16",
+     "name": "Paul M.",
+     "ch": "LinkedIn ads",
+     "ad": "deadcold",
+     "q": 0,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": true,
+     "offer_asked": false
+    },
+    {
+     "day": "2026-12-16",
+     "date": "2026-12-16",
+     "name": "Ben J.",
+     "ch": "LinkedIn ads",
+     "ad": "coldgraveyard",
+     "q": 1,
+     "state": "confirmed",
+     "status": "confirmed",
+     "self": true,
+     "offer_asked": true
+    }
+   ]
+  }
+ },
+ "funnel": {
+  "this": {
+   "li_clicks": 510,
+   "li_report_leads": 132,
+   "report_leads": 165,
+   "click_to_lead": 25.9,
+   "lead_to_book": 8.5,
+   "vsl_visitors": null,
+   "books": 14,
+   "q": 13
+  },
+  "prior": {
+   "li_clicks": 498,
+   "li_report_leads": 109,
+   "report_leads": 145,
+   "click_to_lead": 21.9,
+   "lead_to_book": 11.7,
+   "vsl_visitors": null,
+   "books": 17,
+   "q": 16
+  }
+ },
+ "content": {
+  "posts": 7,
+  "imp": 120,
+  "likes": 5,
+  "shares": 0,
+  "clicks": 9,
+  "list": [
+   {
+    "date": "2026-12-18",
+    "title": "Referrals are the best leads most B2B founders will ever get. They're also the h",
+    "imp": 6,
+    "reach": 4,
+    "likes": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Whenever someone tells me ads don't work for B2B, I ask what they ran. It's usua",
+    "imp": 14,
+    "reach": 9,
+    "likes": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   {
+    "date": "2026-12-20",
+    "title": "Our qualified-lead share went from 66% to 83%. Here's why we're not celebrating ",
+    "imp": 26,
+    "reach": 15,
+    "likes": 2,
+    "shares": 0,
+    "clicks": 1
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Pipeline blame, ranked.  Slow month? Sales says the leads are bad. Marketing say",
+    "imp": 36,
+    "reach": 22,
+    "likes": 1,
+    "shares": 0,
+    "clicks": 0
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Cold buyers don't trust you yet. That's not personal.  They've never heard of yo",
+    "imp": 16,
+    "reach": 10,
+    "likes": 0,
+    "shares": 0,
+    "clicks": 1
+   },
+   {
+    "date": "2026-12-23",
+    "title": "What our clients see every week.  We moved client reporting into one dashboard. ",
+    "imp": 9,
+    "reach": 3,
+    "likes": 0,
+    "shares": 0,
+    "clicks": 6
+   },
+   {
+    "date": "2026-12-24",
+    "title": "A short translation guide for B2B founders and sales leaders.  Most of these phr",
+    "imp": 13,
+    "reach": 8,
+    "likes": 2,
+    "shares": 0,
+    "clicks": 1
+   }
+  ]
+ },
+ "last5k": [
+  {
+   "camp": "bg2 US",
+   "id": "732802984",
+   "start": "2026-11-18",
+   "end": "2026-12-24",
+   "spend": 5022.75,
+   "strict": {
+    "strats": 20,
+    "asked": 6,
+    "scopes": 5
+   },
+   "ft_scopes": 7,
+   "any": {
+    "strats": 31,
+    "asked": 9,
+    "scopes": 8,
+    "ads": [
+     {
+      "ad": "coldgraveyard",
+      "strats": 29,
+      "asked": 9,
+      "scopes": 8,
+      "who": [
+       "Gibran M..",
+       "Shane C..",
+       "Anna R..",
+       "Philip S..",
+       "Ricardo A..",
+       "Berkeley B..",
+       "Berkeley B..",
+       "Ben J.."
+      ]
+     },
+     {
+      "ad": "2013selling_v2_inmails",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "drypipe_v2",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "drypipe",
+      "strats": 2,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "STATIC-sent-delivered-ghosted_v2",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "Duplicate_drypipe",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     }
+    ]
+   },
+   "ads": [
+    {
+     "ad": "coldgraveyard",
+     "spend": 4627.94,
+     "strats": 19,
+     "asked": 6,
+     "scopes": 5,
+     "ft_scopes": 7
+    },
+    {
+     "ad": "2013selling_v2_inmails",
+     "spend": 203.97,
+     "strats": 1,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "drypipe_v2",
+     "spend": 85.0,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "drypipe",
+     "spend": 53.76,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "STATIC-sent-delivered-ghosted_v2",
+     "spend": 50.15,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "Duplicate_drypipe",
+     "spend": 1.93,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    }
+   ]
+  },
+  {
+   "camp": "bg2 EU",
+   "id": "887084114",
+   "start": "2026-11-04",
+   "end": "2026-12-24",
+   "spend": 5071.87,
+   "strict": {
+    "strats": 22,
+    "asked": 4,
+    "scopes": 3
+   },
+   "ft_scopes": 5,
+   "any": {
+    "strats": 32,
+    "asked": 6,
+    "scopes": 5,
+    "ads": [
+     {
+      "ad": "deadcold",
+      "strats": 31,
+      "asked": 5,
+      "scopes": 5,
+      "who": [
+       "Danny V..",
+       "Julien G..",
+       "Trinity W..",
+       "Marc O..",
+       "Aernout M.."
+      ]
+     },
+     {
+      "ad": "STATIC-inmails-map-eu",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "STATIC-team-not-tied-to-number-eu",
+      "strats": 1,
+      "asked": 1,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "STATIC-same-50-firm-list-eu",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "STATIC-sent-delivered-ghosted-eu",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "T1205-LI-EU-DEADCOLD-STATIC-v1",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "googletranslate",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "drypipe",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     }
+    ]
+   },
+   "ads": [
+    {
+     "ad": "deadcold",
+     "spend": 4629.59,
+     "strats": 21,
+     "asked": 3,
+     "scopes": 3,
+     "ft_scopes": 5
+    },
+    {
+     "ad": "STATIC-inmails-map-eu",
+     "spend": 206.47,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "STATIC-team-not-tied-to-number-eu",
+     "spend": 112.36,
+     "strats": 1,
+     "asked": 1,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "STATIC-same-50-firm-list-eu",
+     "spend": 42.52,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "STATIC-sent-delivered-ghosted-eu",
+     "spend": 38.61,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "T1205-LI-EU-DEADCOLD-STATIC-v1",
+     "spend": 25.8,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "googletranslate",
+     "spend": 15.32,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "drypipe",
+     "spend": 1.05,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    }
+   ]
+  },
+  {
+   "camp": "bg1 US",
+   "id": "700616844",
+   "start": "2026-09-23",
+   "end": "2026-12-24",
+   "spend": 5069.2,
+   "strict": {
+    "strats": 13,
+    "asked": 3,
+    "scopes": 1
+   },
+   "ft_scopes": 5,
+   "any": {
+    "strats": 25,
+    "asked": 10,
+    "scopes": 7,
+    "ads": [
+     {
+      "ad": "colddead",
+      "strats": 6,
+      "asked": 2,
+      "scopes": 1,
+      "who": [
+       "Marcus P.."
+      ]
+     },
+     {
+      "ad": "drypipe2",
+      "strats": 10,
+      "asked": 3,
+      "scopes": 1,
+      "who": [
+       "Alan R.."
+      ]
+     },
+     {
+      "ad": "datadoesn'tlie",
+      "strats": 3,
+      "asked": 3,
+      "scopes": 3,
+      "who": [
+       "Will H..",
+       "Will H..",
+       "Will H.."
+      ]
+     },
+     {
+      "ad": "freebook",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "Duplicate_googletranslate",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     },
+     {
+      "ad": "beforeafter",
+      "strats": 0,
+      "asked": 0,
+      "scopes": 0,
+      "who": []
+     }
+    ]
+   },
+   "ads": [
+    {
+     "ad": "colddead",
+     "spend": 2566.42,
+     "strats": 4,
+     "asked": 1,
+     "scopes": 0,
+     "ft_scopes": 1
+    },
+    {
+     "ad": "drypipe2",
+     "spend": 1794.33,
+     "strats": 8,
+     "asked": 2,
+     "scopes": 1,
+     "ft_scopes": 1
+    },
+    {
+     "ad": "datadoesn'tlie",
+     "spend": 479.35,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 1
+    },
+    {
+     "ad": "freebook",
+     "spend": 107.75,
+     "strats": 1,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "Duplicate_googletranslate",
+     "spend": 84.3,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    },
+    {
+     "ad": "beforeafter",
+     "spend": 37.05,
+     "strats": 0,
+     "asked": 0,
+     "scopes": 0,
+     "ft_scopes": 0
+    }
+   ]
+  }
+ ]
+}

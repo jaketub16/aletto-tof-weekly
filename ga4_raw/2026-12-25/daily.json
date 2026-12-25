@@ -1,0 +1,846 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "pagePath"
+  },
+  {
+   "name": "date"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "sessions",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261214"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "178"
+    },
+    {
+     "value": "183"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261221"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "171"
+    },
+    {
+     "value": "179"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261215"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "166"
+    },
+    {
+     "value": "179"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261222"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "164"
+    },
+    {
+     "value": "166"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261216"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "159"
+    },
+    {
+     "value": "166"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261213"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "151"
+    },
+    {
+     "value": "154"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261220"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "125"
+    },
+    {
+     "value": "127"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261217"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "118"
+    },
+    {
+     "value": "123"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261211"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "115"
+    },
+    {
+     "value": "115"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261212"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "111"
+    },
+    {
+     "value": "112"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261219"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "108"
+    },
+    {
+     "value": "110"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261218"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "103"
+    },
+    {
+     "value": "107"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261223"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "103"
+    },
+    {
+     "value": "110"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/saasreport"
+    },
+    {
+     "value": "20261224"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "74"
+    },
+    {
+     "value": "76"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261216"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "56"
+    },
+    {
+     "value": "58"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261221"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "48"
+    },
+    {
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261222"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "51"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261215"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "40"
+    },
+    {
+     "value": "44"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261214"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "39"
+    },
+    {
+     "value": "43"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261211"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "33"
+    },
+    {
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261218"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "32"
+    },
+    {
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261217"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "31"
+    },
+    {
+     "value": "33"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261213"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "30"
+    },
+    {
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261223"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "30"
+    },
+    {
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261220"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "27"
+    },
+    {
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261212"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "23"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261219"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-1-7481"
+    },
+    {
+     "value": "20261224"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261220"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261222"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261211"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261219"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261212"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261215"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261218"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261223"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261216"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261213"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261217"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261224"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261214"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/freetraining-booking-6842"
+    },
+    {
+     "value": "20261221"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "20261216"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "/confirmed"
+    },
+    {
+     "value": "20261217"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 44,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/New_York"
+ },
+ "propertyQuota": {
+  "tokensPerDay": {
+   "consumed": 26,
+   "remaining": 199859
+  },
+  "tokensPerHour": {
+   "consumed": 26,
+   "remaining": 39973
+  },
+  "concurrentRequests": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "serverErrorsPerProjectPerHour": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "potentiallyThresholdedRequestsPerHour": {
+   "consumed": 0,
+   "remaining": 120
+  },
+  "tokensPerProjectPerHour": {
+   "consumed": 26,
+   "remaining": 13971
+  }
+ },
+ "kind": "analyticsData#runReport"
+}

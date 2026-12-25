@@ -154,13 +154,40 @@ def contact_fields(contact):
     return out
 
 
+def _norm_get_attr(a, is_first=False, is_last=False):
+    if not isinstance(a, dict) or not a:
+        return None
+    d = dict(a)
+    if d.get('url') and not d.get('pageUrl'):
+        d['pageUrl'] = d['url']
+    if d.get('campaign') and not d.get('utmCampaign'):
+        d['utmCampaign'] = d['campaign']
+    if d.get('fbclid') and not d.get('utmFbclid'):
+        d['utmFbclid'] = d['fbclid']
+    if is_first:
+        d['isFirst'] = True
+    if is_last:
+        d['isLast'] = True
+    return d
+
+
 def ordered_attributions(contact):
-    """First touch first, then middle ones, last touch last."""
+    """First touch first, then middle ones, last touch last.
+    Falls back to GET /contacts/{id} attributionSource / lastAttributionSource when attributions[] is absent."""
     att = [a for a in ((contact or {}).get('attributions') or []) if isinstance(a, dict)]
-    first = [a for a in att if a.get('isFirst')]
-    last = [a for a in att if a.get('isLast') and not a.get('isFirst')]
-    mid = [a for a in att if a not in first and a not in last]
-    return first + mid + last
+    if att:
+        first = [a for a in att if a.get('isFirst')]
+        last = [a for a in att if a.get('isLast') and not a.get('isFirst')]
+        mid = [a for a in att if a not in first and a not in last]
+        return first + mid + last
+    out = []
+    f = _norm_get_attr((contact or {}).get('attributionSource'), is_first=True)
+    l = _norm_get_attr((contact or {}).get('lastAttributionSource'), is_last=True)
+    if f:
+        out.append(f)
+    if l and (not f or l.get('pageUrl') != f.get('pageUrl') or l.get('medium') != f.get('medium')):
+        out.append(l)
+    return out
 
 
 def is_meta_paid(attr, source=''):
@@ -206,16 +233,30 @@ def _camp_ad(a):
     return campaign_ad(a)
 
 
-def classify_lead(contact):
-    """Return dict(ch, adset, ad, reason, attr) for one GHL contact. See rules above."""
+def classify_lead(contact, allow_later_fallback=True):
+    """Return dict(ch, adset, ad, reason, attr) for one GHL contact. See rules above.
+    allow_later_fallback=False enforces strict single-touch attribution (no later-touch or customFields overwrite)."""
     contact = contact or {}
     src = (contact.get('source') or '').strip()
     att = ordered_attributions(contact)
     cf = contact_fields(contact)
     # 1. paid signals from any attribution (first touch wins among paid ones)
-    for a in att:
+    for idx, a in enumerate(att):
         if is_meta_paid(a, src):
             camp, ad = _camp_ad(a)
+            if not camp and allow_later_fallback:
+                # Fallback (rule model only): if first Meta touch is a bare fbclid with no ad-set UTM,
+                # check later Meta touches on the SAME platform for explicit campaign/adset/ad UTMs.
+                for a2 in att[idx + 1:]:
+                    if is_meta_paid(a2, src):
+                        camp2, ad2 = _camp_ad(a2)
+                        if camp2:
+                            return dict(ch=META_ADS, adset=camp2, ad=ad2, reason='meta_paid_later_utm', attr=a2)
+                cfs0, cfm0, cfch0 = cf.get('utm_source', '').lower(), cf.get('utm_medium', ''), cf.get('lead_source_channel', '')
+                if cfs0 == 'fb_ad' or cfch0 == 'Paid Social - Meta':
+                    cf_camp = cf.get('utm_campaign') if is_generic_medium(cfm0) or not cfm0 else cfm0
+                    if cf_camp:
+                        return dict(ch=META_ADS, adset=cf_camp, ad=cf.get('utm_content', ''), reason='meta_paid_cf_fallback', attr=a)
             return dict(ch=META_ADS, adset=camp, ad=ad, reason='meta_paid' + ('' if a.get('isFirst') else '_later_touch'), attr=a)
         if is_linkedin_paid(a, src):
             camp, ad = _camp_ad(a)

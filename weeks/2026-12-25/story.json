@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-25",
+ "title_date": "Fri Dec 25, 2026",
+ "week_label": "Fri Dec 18 – Thu Dec 24, 2026 (ET)",
+ "prior_label": "Dec 11 – Dec 17",
+ "verdict_h": "Holiday spend down 21% ($2,730), leads up 14% (165), 14 Strats booked (13 q). 1 Blueprint offer delivered on thin holiday shows.",
+ "verdict_sub": "Spend $2,730 ($3,443 prior), all actuals. 165 report leads (+14%, 107 qualified), 14 booked Strategy calls (13 qualified, $210/qStrat — 10 scheduled post-Christmas). LinkedIn Ads carried the week: 12 booked / 12 qualified ($142/qStrat) on $1,707 + 1 Blueprint offer delivered (Ben J. on coldgraveyard). Meta Heat: $1,024 → 29 leads / 22q, 1 Strat (no-show). VSL → self-book held at 2.9% (inside 2–5% bar). MTD Dec 1–24 is $10,976 (pacing $14.2k/mo).",
+ "verdict_flags": [
+  [
+   "g",
+   "LinkedIn Ads: coldgraveyard 2.02% CTR, 8 qStrats & 1 Blueprint offer",
+   "$1,707 (-14%) → 132 leads (84 qualified, $20/q), 12 booked Strats / 12 qualified ($142/qStrat), and Ben J.'s Blueprint offer ($5k + $699/mo) on Dec 18. STATIC-same-50-firm-list-eu launched in bg2 EU at 2.89% CTR (3 leads / 2q on $25)."
+  ],
+  [
+   "a",
+   "Meta Heat: holiday booking dip (1 Strat); HARD-TO-REACH at $1,150",
+   "$1,024 (-29%) → 29 leads (22 qualified, $47/q), 1 booked Strat (no-show). 3 Meta test ad sets paused this week. HARD-TO-REACH reached $1,150 since launch (19 leads / 13q, 0 Strats, 0 qualified calls) — $50 from the $1,200 kill rule; recommend pause."
+  ],
+  [
+   "a",
+   "Spend pace: $14.2k/mo after holiday trim ($130/day on LinkedIn)",
+   "Dec 1–24 lead-gen spend is $10,976 ($6,462 LinkedIn + $4,514 Meta Heat; brand excluded). Active LinkedIn budget trimmed to $130/day (bg2 US $80, bg2 EU $50). Restore post-holiday to land inside $15k–$18k/mo."
+  ]
+ ],
+ "budget_note": "Read live Fri Dec 25 ~07:30 Madrid (read-only): bg2 US $80 + bg2 EU $50 = $130/day active on LinkedIn (holiday trim from $260/day; rt-vsl remains paused). Meta Heat ran $1,024 lead-gen across FR-ABO-QSTRAT after pausing 3 test ad sets.",
+ "winners": [
+  [
+   "coldgraveyard",
+   "LinkedIn · bg2 US",
+   "$1,049 · CTR 2.02% (up from 1.69%) · 64 leads / 45 qualified ($23/q) · <b>8 booked Strats / 8 qualified ($131/qStrat)</b> · <b>Ben J.'s Blueprint offer delivered</b>. Last $5k: <b>20 Strats, 6 offers/asks ($837/ask)</b>."
+  ],
+  [
+   "deadcold",
+   "LinkedIn · bg2 EU",
+   "$576 · CTR 1.59% · 64 leads / 37 qualified ($16/q) · <b>3 booked Strats / 3 qualified ($192/qStrat)</b>. Last $5k: $5,072 → 22 Strats, 4 offers/asks. Still the cheapest qualified lead engine."
+  ],
+  [
+   "STATIC-same-50-firm-list-eu",
+   "LinkedIn · bg2 EU test",
+   "Launched this week: $25 · 519 imp · 15 clicks · <b>2.89% CTR</b> · <b>3 leads / 2 qualified ($12/q)</b>. Strongest early signal of the 4 EU statics; keep running for sample size."
+  ]
+ ],
+ "losers": [
+  [
+   "HARD-TO-REACH",
+   "Meta · Heat cold",
+   "$197 this week → 4 leads / 4q, 0 Strats, 0 qualified calls. Since launch (Nov 19): <b>$1,150 → 19 leads / 13q, 0 Strats, 0 qualified calls</b>. $50 from $1,200 kill rule; recommend pause."
+  ],
+  [
+   "GOOGLESPAM",
+   "Meta · Heat test",
+   "$55 this week → <b>0 leads, 0 Strats, 0 qualified calls</b>. Since launch: $166 → 4 leads / 2q, 0 Strats, 0 qualified calls. Past $100 stop-loss with 0 leads this week; recommend pause."
+  ],
+  [
+   "2013SELLING",
+   "Meta · Heat cold",
+   "$150 this week → 6 leads / 4q, 0 Strats, 0 qualified calls. Since launch: <b>$860 → 27 leads / 16q, 2 Strats / 1q, 0 Blueprint offers</b>. Watchlist toward $1,200 kill rule."
+  ]
+ ],
+ "fatigue": [
+  [
+   "g",
+   "bg2 US / coldgraveyard: CTR jumped to 2.02%",
+   "Spend $1,049 ($1,034 prior). CTR climbed 1.69% → 2.02%, CPC dropped to $4.86, 64 leads / 45q ($23/q), 8 booked qStrats. Still 100% of bg2 US spend — add a fresh static to share load."
+  ],
+  [
+   "g",
+   "bg2 EU / deadcold: CTR 1.59%, $16/qualified lead",
+   "Spend $576 ($670 prior). CTR rose 1.43% → 1.59%, CPC $2.11, 64 leads / 37q ($16/q), 3 booked qStrats. 4 new EU statics took $80 of bg2 EU spend; STATIC-same-50-firm-list-eu led at 2.89% CTR."
+  ],
+  [
+   "a",
+   "Meta Heat: holiday booking lull across active ad sets",
+   "Active Meta ad sets (COLD-EMAIL-REPUTATION $317, HARD-TO-REACH $197, 2013SELLING $150, RT $141) still generated 29 leads / 22q (11.6% opt-in, up from 7.1%) but 0 self-booked Strats on GA4 during Christmas week."
+  ]
+ ],
+ "content_best": [
+  [
+   "Apple grew faster than 67 of 84 household-name companies",
+   "198,920 views · 151,977 reach · 276 eng (0.14% ER)",
+   "Jake · LinkedIn image (Dec 22) — #1 hot post of the week."
+  ],
+  [
+   "The 40 biggest dividend checks in America add up to $328B",
+   "176,003 views · 134,401 reach · 223 eng (0.13% ER)",
+   "Jake · LinkedIn image (Dec 21) — #2 post of the week."
+  ],
+  [
+   "Walmart keeps 3 cents of every dollar it sells",
+   "157,518 views · 122,462 reach · 266 eng (19 comments, 0.17% ER)",
+   "Jake · LinkedIn image (Dec 24) — highest comment velocity."
+  ]
+ ],
+ "content_points": [
+  "Total content surged +84% WoW to 843,602 views (459,288 prior) and 1,278 engagements (+55%) on 322 posts.",
+  "Jake's LinkedIn exploded +207% WoW to 552,877 views (857 eng) on 37 posts — 3 public-company visual benchmarks drove 96% of it.",
+  "Organic leads: Instagram (1q) and LinkedIn organic (1q) tied for #1 qualified organic lead; Facebook (1 unq) and ChatGPT (1 unq + 1 Strat) added 2 more."
+ ],
+ "recs": [
+  [
+   "Pause HARD-TO-REACH on Meta Heat",
+   "Results: $197 this week → 4 leads / 4q, 0 Strats, 0 qualified calls. Since launch (Nov 19): $1,150 → 19 leads / 13q, 0 Strats, 0 qualified calls ($50 shy of $1,200 kill rule)."
+  ],
+  [
+   "Pause GOOGLESPAM on Meta Heat",
+   "Results: $55 this week → 0 leads, 0 Strats, 0 qualified calls. Since launch: $166 → 4 leads / 2q, 0 Strats, 0 qualified calls (past $100 stop-loss with 0 leads this week)."
+  ],
+  [
+   "Restore LinkedIn daily budgets post-Christmas (Mon Dec 28)",
+   "Current $130/day (bg2 US $80, bg2 EU $50) puts December pace at $14.2k/mo. Restoring bg2 US to $160 and bg2 EU to $100 ($260/day) brings pace back inside $15k–$18k/mo while coldgraveyard runs at 2.02% CTR and $131/booked qStrat."
+  ],
+  [
+   "Fix GA4 (not set) VSL traffic spike (34.1% of VSL users)",
+   "(not set) jumped from 14.4% to 34.1% (71 of 208 VSL visitors) this week. Audit redirect/session-handoff from /saasreport to /freetraining-1-7481 so UTM attribution doesn't drop before booking."
+  ],
+  [
+   "Next week's 80/20 test plan (Higgsfield images, Jake approval before launch)",
+   "80%: duplicate COLD-EMAIL-REPUTATION on Meta Heat (same copy, image swap only, Advantage+ off) with 2 fresh Higgsfield statics, plus port STATIC-same-50-firm-list-eu (2.89% CTR in EU) into bg2 US. 20%: test a 'Walmart keeps 3 cents of every dollar / margin vs outbound CAC' visual in a duplicated Meta test ad set."
+  ]
+ ],
+ "gaps": [
+  [
+   "a",
+   "Hero metric: Cost per Qualified Call (Blueprint offer delivered)",
+   "Per Jake's Dec 22 rule, ads are now judged on cost per qualified call (showed + Blueprint offer delivered), not Scopes. Holiday week had only 4 held shows (1 offer delivered: Ben J.; 10 of 14 booked Strats sit post-Christmas Dec 28+)."
+  ],
+  [
+   "a",
+   "2 held Strats missing Fathom recordings",
+   "Peter I. (Meta, Dec 18) and Gareth C. (LinkedIn drypipe, Dec 18) showed in GHL with no Fathom recording, so Blueprint offer delivery could not be verified for those 2 calls."
+  ],
+  [
+   "a",
+   "GA4 (not set) VSL share jumped to 34.1%",
+   "71 of 208 VSL visitors had (not set) source (up from 14.4% prior / 17.1% 30d). book_strategy_call fired 76 times in 30d, while /confirmed recorded 0 users this week."
+  ],
+  [
+   "a",
+   "Hyros retired; portal attribution engine is source of truth",
+   "All lead, Strat, and Blueprint-offer counts now come from Aletto's GHL + Fathom attribution engine (aletto-portal.aletto-capi.workers.dev). 1 LinkedIn Strat (Adrienne L.) came via post-text link (untracked ad)."
+  ],
+  [
+   "b",
+   "Content tracking",
+   "No Skool data source. Jake's LinkedIn drove 552,877 views with only 1 tracked organic LinkedIn lead (/training-free); post-level UTM tracking is not yet pinned on viral posts."
+  ]
+ ],
+ "content2": {
+  "score_h": "322 posts, 844k views (+84% WoW). Jake's LinkedIn tripled to 553k views on 3 visual benchmarks.",
+  "score_sub": "Jake + Aletto, every platform Metricool reads, Fri Dec 18 – Thu Dec 24 ET vs prior week. 322 posts (364), 843,602 views (459,288, +84%), 1,278 engagements (826, +55%). Jake's LinkedIn: 552,877 views (+207%), 857 engagements on 37 posts. Threads: 256,640 views (+4%), 22 eng. Instagram: 19,785 views (-26%), 231 eng. Facebook: 7,093 (+375%). YouTube: 3,720 (+130%). TikTok: 1,876 (+172%, 92 eng).",
+  "leads_h": "Organic tied between Instagram (1q) and LinkedIn organic (1q); ChatGPT booked 1 Strat.",
+  "leads_sub": "Portal attribution first/last touch: Paid LinkedIn 132 leads (84q, 12 Strats), Paid Meta 29 leads (22q, 1 Strat). Organic: Instagram 1 qualified lead (Diana Z.), LinkedIn organic 1 qualified lead (Naishadh G.), Facebook 1 unqualified lead (Morten), AI assistants / ChatGPT 1 unqualified lead + 1 Strat (Youssef O.). Jake's LinkedIn hit 552.9k views with 1 tracked organic lead.",
+  "hot": {
+   "title": "\"Apple grew faster than 67 of 84 household-name companies last year.\"",
+   "meta": "Jake · LinkedIn image post · Dec 22, 2026",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541057715603734529",
+   "why": [
+    "#1 post across all platforms: 198,920 views, 151,977 reach, 273 likes, 3 comments (276 engagements, 0.14% ER).",
+    "Counter-intuitive scale hook ('Apple' + '67 of 84 household-name companies') stops B2B executives mid-scroll and forces a click to inspect the visual ranking.",
+    "Clean visual benchmark of recognizable public companies creates instant dwell time — the exact same format that powered #2 ($328B dividends, 176k views) and #3 (Walmart 3-cent margin, 158k views, 19 comments)."
+   ],
+   "runner": "Runners-up: <b>\"The 40 biggest dividend checks in America add up to $328B.\"</b> (176,003 views, 223 eng) and <b>\"Walmart keeps 3 cents of every dollar it sells.\"</b> (157,518 views, 266 eng, <b>19 comments</b> — highest comment rate). Top 3 LinkedIn visuals = 532,441 views (96% of LinkedIn reach)."
+  },
+  "hooks": [
+   "\"Apple grew faster than 67 of 84 household-name companies last year — and spent less on sales as a % of revenue than almost all of them.\"",
+   "\"Walmart keeps 3 cents of every dollar it sells. Most B2B founders burn 30 cents of every dollar on outbound that prospects ignore.\"",
+   "\"The 40 biggest dividend checks in America add up to $328B. Profitable companies don't out-dial the market — they own demand.\"",
+   "\"Nothing happens, and then everything happens. That's how inbound demand compounds while cold outbound decays every quarter.\"",
+   "\"It takes three seconds to make the ad and nine hours to come up with the idea. Most B2B teams are scaling the three-second part.\""
+  ],
+  "super": [
+   "\"Why Apple grows faster than 67 of 84 household-name companies while B2B teams with 10x the SDR headcount stall: the inbound distribution math nobody puts on a slide.\"",
+   "\"Walmart keeps 3 cents on the dollar and built a $600B machine on velocity — here's the exact CAC-to-pipeline benchmark every $10M+ B2B founder should steal in 2027.\"",
+   "\"We analyzed 84 household-name 10-Ks and 40 dividend giants: the companies compounding fastest all solved buyer trust before a rep ever picked up the phone.\""
+  ],
+  "tests": [
+   [
+    "Pin a UTM-tagged /saasreport link in the first comment of every 10-K LinkedIn visual",
+    "Jake's LinkedIn jumped +207% to 552,877 views (3 posts >150k each) with only 1 tracked organic LinkedIn lead. Capturing even 0.05% click-through = 250+ free report visitors/week."
+   ],
+   [
+    "Turn the 'Walmart keeps 3 cents' post into a 35-second Instagram Reel & YouTube Short",
+    "Walmart drove 157.5k views and 19 comments (highest comment velocity on LinkedIn); YouTube views jumped +130% (3,720) and Instagram tied for #1 qualified organic lead."
+   ],
+   [
+    "Double down on short-form founder-truth Reels on TikTok & Instagram",
+    "TikTok views jumped +172% WoW (1,876) with 5.1%–7.7% ER on 'AI / priority / 9 hours to come up with the idea' clips; 'Nothing happens, and then everything happens' hit 4.53% ER (8 saves) on Instagram."
+   ],
+   [
+    "Add an AI-search / ChatGPT landing page test for B2B outbound benchmarks",
+    "ChatGPT (chatgpt.com) delivered a direct /saasreport lead AND booked Strategy call this week (Youssef O.) with $0 ad spend; publishing crawlable benchmark summaries can compound AI-assistant referrals."
+   ]
+  ]
+ },
+ "text": {
+  "title_meta": "Meta = Heat account actuals; old locked account excluded. Brand spend excluded. Hero metric: cost per qualified call (Blueprint offer delivered).",
+  "title_src": "Sources: LinkedIn Ads (513100372) and Meta Heat (act_1679934240262053), GA4 (540656492), GHL + Fathom attribution engine (aletto-portal.aletto-capi.workers.dev), Metricool + Zernio (content). Read-only pull, Fri Dec 25. Prospects shown as first name + last initial.",
+  "title_notes": [
+   "Same week window as every Friday pack: Friday Dec 18 to Thursday Dec 24, Eastern time (Christmas week).",
+   "Per Jake's Dec 22 rule, ads are judged on cost per qualified call (Blueprint offer delivered), not Scopes."
+  ],
+  "week_notes": [
+   "Holiday week saw spend drop 21% ($2,730) while report leads rose +14% to 165 (107 qualified).",
+   "10 of the 14 booked Strategy calls sit post-Christmas (Dec 28+), so show and Blueprint-offer outcomes will land next week."
+  ],
+  "spend_h": "$2,730 spent, down 21% (holiday trim). LinkedIn -14%, Meta Heat -29%.",
+  "spend_sub": "LinkedIn actual $1,707 (-14%, $0 retargeting — rt-vsl paused Dec 16). Meta Heat actual $1,024 (-29%). Month to date (Dec 1–24): $10,976 lead-gen, pacing $14.2k for December (just under $15k–$18k due to holiday trim). Brand not counted: BTD $0, Jake IG boosts $404.",
+  "bud_lbl": "LinkedIn daily budgets now (read Fri Dec 25)",
+  "bud_labels": {
+   "fr-winners-bg2-ss-sd-es": "bg2 US",
+   "fr-winners-bg2-ss-sd-es-eu": "bg2 EU"
+  },
+  "spend_src": "LinkedIn: account 513100372 actuals; budgets read live Fri Dec 25. Meta Heat: act_1679934240262053 lead-gen actuals (brand & IG boosts excluded).",
+  "spend_notes": [
+   "Active LinkedIn budget is $130/day: bg2 US $80 + bg2 EU $50 (holiday trim from $260/day).",
+   "MTD Dec 1–24 is $10,976 ($457/day) → $14.2k/mo; restore $260/day Mon Dec 28 to stay inside $15k–$18k."
+  ],
+  "funnel_h": "Report opt-in jumped 15.0% → 20.0% (165 leads); VSL → self-book held at 2.9% (inside 2–5% bar)",
+  "funnel_books_src": "GHL Strategy, SDR, Extended and Bot calendars (ET)",
+  "funnel_notes": [
+   "LinkedIn report-page opt-in surged to 33.8% (132 / 391); Meta improved from 7.1% → 11.6% (29 / 251).",
+   "VSL avg engagement time doubled from 45s → 89s/user despite holiday volume dip."
+  ],
+  "vsl_d30_lbl": "30d (Nov 25–Dec 24)",
+  "vsl_h": "208 VSL visitors (243 prior), 6 self-booked calls = 2.9% VSL → book (inside 2–5% bar)",
+  "vsl_sub": "VSL unique users dipped 14% WoW (243 → 208; 1,009 over 30 days) while engagement doubled to 89s/user. Self-booked rate held at 2.9% (2.9% prior); LinkedIn ads hit 4.6% (5 / 108, up from 3.3% prior).",
+  "vsl_read": "LinkedIn ads are converting strongly on both the report page (33.8%) and VSL (4.6% self-booked). The red flag is (not set) jumping to 34.1% of VSL visitors (71 / 208) — audit session handoff.",
+  "vsl_note3": "Mobile was 52% of VSL visitors (108 mobile, 99 desktop, 1 tablet); avg engagement 89s (up from 45s).",
+  "vsl_books_src": "Self-booked Strats (GHL main calendar) ÷ GA4 VSL unique users",
+  "books_h": "14 Strategy calls booked (13 qualified) — 12 LinkedIn, 1 Meta, 1 ChatGPT",
+  "books_sub_tail": "10 of 14 booked Strats sit post-Christmas (Dec 28+). On held calls Dec 18–24, 1 Blueprint offer was delivered (Ben J., LinkedIn coldgraveyard).",
+  "books_src": "GHL calendars + Fathom Blueprint-offer check (aletto-portal.aletto-capi.workers.dev). Source from GHL contact (paid touch wins).",
+  "books_notes": [
+   "LinkedIn booked 12 qualified Strats ($142/booked qStrat): 8 coldgraveyard, 3 deadcold, 1 post-text link (Adrienne L.).",
+   "Held calls Dec 18–24: Ben J. received the Blueprint offer ($5k + $699/mo); Aernout M. lacked DM; Peter I. & Gareth C. lacked Fathom recordings."
+  ],
+  "cost_h": "$210 per qualified booked Strat ($142 LinkedIn); 1 Blueprint offer delivered on holiday shows",
+  "cost_sub_tail": "Per Jake's Dec 22 rule, ads are judged on cost per qualified call (Blueprint offer delivered), not Scopes. Target: $500–$750 (10–15% of $5k Blueprint).",
+  "cost_src": "Actual lead-gen spend ÷ GHL qualified booked Strats & Fathom-verified Blueprint offers.",
+  "cost_notes": [
+   "LinkedIn is delivering $20/qLead and $142/booked qStrat; 10 booked calls sit next week so offer cost will normalize post-holiday.",
+   "Legacy Scopes (3 booked, all LinkedIn) are no longer used to optimize ads per Jake's Dec 22 rule."
+  ],
+  "l5_end": "Dec 24",
+  "l5_h": "Last $5k per LinkedIn campaign: bg2 US $837/ask (20 Strats), bg2 EU $1,268/ask (22 Strats)",
+  "l5_sub_tail": "Rolling last $5,000 spend through Dec 24 (attribution engine). Both strict last-touch and any-Strat methods shown.",
+  "l5_src": "LinkedIn daily spend + GHL/Fathom attribution engine through Dec 24, 2026.",
+  "l5_notes": [
+   "bg2 US ($5,023, Nov 18–Dec 24): 20 Strats, 6 offers/asks ($837/ask).",
+   "bg2 EU ($5,072, Nov 4–Dec 24): 22 Strats, 4 offers/asks ($1,268/ask)."
+  ],
+  "l5ad_h": "Last $5k by LinkedIn creative: coldgraveyard carries bg2 US; deadcold carries bg2 EU",
+  "l5ad_sub": "Spend, Strats, and offers/asks per creative across each campaign's rolling $5k window through Dec 24.",
+  "l5ad_src": "LinkedIn creative spend + GHL/Fathom attribution engine through Dec 24, 2026.",
+  "l5ad_notes": [
+   "coldgraveyard remains the primary LinkedIn workhorse (2.02% CTR this week, 8 booked qStrats, 1 Blueprint offer delivered).",
+   "4 new statics launched in bg2 EU this week — STATIC-same-50-firm-list-eu opened at 2.89% CTR."
+  ],
+  "l5ad_cols": [
+   "Creative",
+   "Campaign",
+   "Spend",
+   "Strats",
+   "Asked",
+   "$/Ask",
+   "Scopes"
+  ],
+  "l5ad_trunc": 10,
+  "l5ad_tstyle": "",
+  "cr_h": "Winners: coldgraveyard (2.02% CTR, 8 qStrats) & STATIC-same-50-firm-list-eu (2.89% CTR). Pause HARD-TO-REACH & GOOGLESPAM.",
+  "cr_sub": "Every pause recommendation shows full GHL results (spend, leads, qualified leads, Strats, qualified calls). Waiting for Jake's go before pausing.",
+  "cr_src": "Meta Heat (Nov 19–Dec 24) & LinkedIn (Dec 18–24) actuals + GHL/Fathom attribution engine.",
+  "cr_notes": [
+   "HARD-TO-REACH ($1,150 since launch, 0 Strats, 0 qualified calls) and GOOGLESPAM ($166, 0 leads this week, 0 Strats) are ready to pause.",
+   "COLD-EMAIL-REPUTATION ($1,406 since launch, 8 Strats / 6q) and RT ($876, 2 Strats / 2q) remain Meta's core."
+  ],
+  "fat_h": "No LinkedIn fatigue: coldgraveyard CTR rose to 2.02% and deadcold rose to 1.59%",
+  "fat_sub": "Creative health across active LinkedIn and Meta Heat ad sets, Dec 18–24.",
+  "fat_src": "LinkedIn & Meta Heat daily delivery, Dec 18–24.",
+  "sb_src": "Metricool (Dec 25 pull) + Zernio daily cross-check, Fri Dec 18 – Thu Dec 24 ET vs prior week.",
+  "sb_notes": [
+   "Total views surged +84% WoW to 843,602; engagements jumped +55% to 1,278.",
+   "Jake's LinkedIn tripled (+207% to 552,877 views) on 3 public-company 10-K/benchmark visuals."
+  ],
+  "org_notes": [
+   "Instagram (1q) and LinkedIn organic (1q) tied for #1 qualified organic lead.",
+   "ChatGPT (chatgpt.com) delivered 1 lead and 1 booked Strategy call (Youssef O.) with $0 ad spend."
+  ],
+  "hot_h": "#1 Hot Post: Apple vs 84 household-name companies (198,920 views) — plus hooks & tests for Quill",
+  "hot_sub": "Sent to Quill · Copywriter with 5 new hooks, 3 super hooks, and 4 data-backed tests (zero salary/wage posts per standing rule).",
+  "hot_src": "Metricool Dec 25 pull (Jake LinkedIn, Instagram, TikTok, YouTube, Threads, X; Aletto LinkedIn, IG, FB).",
+  "recs_h": "5 recommended moves (recommend only — waiting on Jake's go for pauses & budget restore)",
+  "recs_sub": "Pause 2 underperforming Meta ad sets, restore LinkedIn budget Mon Dec 28, audit GA4 (not set), and launch 80/20 Higgsfield tests.",
+  "recs_src": "LinkedIn + Meta Heat + GA4 + GHL/Fathom attribution engine through Dec 24, 2026.",
+  "recs_notes": [
+   "No live ad, CRM, or social writes were made during this routine run.",
+   "Once Jake approves the 2 Meta pauses and Mon Dec 28 LinkedIn budget restore, Masterman will execute and log in the Marketing Changes tab."
+  ],
+  "method_books": "GHL calendars + Fathom Blueprint-offer check (aletto-portal.aletto-capi.workers.dev); paid touch beats organic; prospects shown as first name + last initial.",
+  "gaps_notes": [
+   "Every data gap is listed plainly so nothing is hidden behind holiday-week averages."
+  ],
+  "org_tbl_lbl": "Organic & non-paid leads and Strats by source (GHL + portal attribution)",
+  "org_hint_tail": "LinkedIn post-text link leads count as LinkedIn Ads, never organic.",
+  "org_src": "GHL contacts + portal attribution engine (aletto-portal.aletto-capi.workers.dev), Dec 18–24 ET."
+ }
+}
